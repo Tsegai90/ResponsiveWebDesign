@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Fundamentals | CodeNest Academy</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1020;
+      color: #f8fafc;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #111a30;
+      padding: 20px 7%;
+      border-bottom: 1px solid #293750;
+    }
+
+    header a {
+      color: #a78bfa;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 50px auto;
+      padding: 25px;
+    }
+
+    h1, h2 {
+      color: #a78bfa;
+    }
+
+    .lesson {
+      background: #17233d;
+      padding: 25px;
+      border-radius: 12px;
+      margin: 25px 0;
+      border: 1px solid #293750;
+    }
+
+    pre {
+      background: #080d19;
+      color: #86efac;
+      padding: 20px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+
+    .button {
+      display: inline-block;
+      background: #8b5cf6;
+      color: white;
+      padding: 12px 22px;
+      border-radius: 7px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      background: #7040d6;
+    }
+
+    .note {
+      color: #a7b1c5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #a7b1c5;
+      border-top: 1px solid #293750;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a href="../../index.html">&lt;/&gt; CodeNest Academy</a>
+</header>
+
+<main class="container">
+
+  <p style="color:#a78bfa;">FREE BEGINNER COURSE</p>
+
+  <h1>HTML Fundamentals</h1>
+
+  <p class="note">
+    Welcome to your first coding course!
+    Learn HTML from zero and build your first website.
+  </p>
+
+  <section class="lesson">
+    <h2>Lesson 1: What is HTML?</h2>
+
+    <p>
+      HTML stands for HyperText Markup Language.
+      It is used to create the structure of web pages.
+    </p>
+
+    <p>
+      HTML tells the browser what content to display,
+      such as headings, paragraphs, images and links.
+    </p>
+  </section>
+
+  <section class="lesson">
+    <h2>Lesson 2: Your First HTML Document</h2>
+
+    <p>Every basic HTML page starts with this structure:</p>
+
+    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;My First Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello, World!&lt;/h1&gt;
+  &lt;p&gt;I am learning HTML!&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+    <p class="note">
+      Try typing this example in your own index.html file.
+    </p>
+  </section>
+
+  <section class="lesson">
+    <h2>Lesson 3: HTML Headings</h2>
+
+    <p>
+      HTML provides six heading levels, from h1 to h6.
+    </p>
+
+    <pre><code>&lt;h1&gt;Main Heading&lt;/h1&gt;
+&lt;h2&gt;Second Heading&lt;/h2&gt;
+&lt;h3&gt;Third Heading&lt;/h3&gt;</code></pre>
+  </section>
+
+  <section class="lesson">
+    <h2>Lesson 4: Paragraphs</h2>
+
+    <p>Use the p tag to create paragraphs.</p>
+
+    <pre><code>&lt;p&gt;
+  Welcome to CodeNest Academy.
+&lt;/p&gt;</code></pre>
+  </section>
+
+  <section class="lesson">
+    <h2>Practice Exercise</h2>
+
+    <p>Try answering this question:</p>
+
+    <p><strong>Which HTML tag creates the largest heading?</strong></p>
+
+    <button class="button" onclick="checkAnswer('h1')">h1</button>
+    <button class="button" onclick="checkAnswer('p')">p</button>
+    <button class="button" onclick="checkAnswer('h6')">h6</button>
+
+    <p id="result" aria-live="polite"></p>
+  </section>
+
+  <section class="lesson">
+    <h2>Congratulations!</h2>
+
+    <p>
+      You have started learning HTML.
+      Keep practicing and continue building your skills.
+    </p>
+
+    <a class="button" href="../../index.html">
+      Back to Academy
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 CodeNest Academy. Learn. Build. Grow.
+</footer>
+
+<script>
+  function checkAnswer(answer) {
+    const result = document.getElementById("result");
+
+    if (answer === "h1") {
+      result.textContent = "Correct! h1 is the largest heading.";
+      result.style.color = "#4ade80";
+    } else {
+      result.textContent = "Not quite. Try again!";
+      result.style.color = "#fb923c";
+    }
+  }
+</script>
+
+</body>
+</html>
