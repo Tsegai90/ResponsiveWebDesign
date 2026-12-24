@@ -860,3 +860,35 @@ button {
     gap: 3px;
   }
 }
+   /* =================================
+   ENGLISH / TIGRINYA LANGUAGE SWITCHER
+================================= */
+
+.language-item {
+    list-style: none;
+}
+
+#languageSwitcher {
+    background: var(--card);
+    color: var(--white);
+    border: 1px solid var(--purple);
+    border-radius: 7px;
+    padding: 9px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+#languageSwitcher:hover {
+    border-color: var(--purple-light);
+}
+
+#languageSwitcher:focus {
+    outline: 2px solid var(--purple-light);
+    outline-offset: 3px;
+}
+
+#languageSwitcher option {
+    background: var(--card);
+    color: var(--white);
+}

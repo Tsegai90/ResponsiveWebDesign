@@ -23,12 +23,32 @@
       background: #111a30;
       padding: 20px 7%;
       border-bottom: 1px solid #293750;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
     }
 
     header a {
       color: #a78bfa;
       text-decoration: none;
       font-weight: bold;
+    }
+
+    #languageSwitcher {
+      background: #17233d;
+      color: #f8fafc;
+      border: 1px solid #8b5cf6;
+      border-radius: 7px;
+      padding: 9px 12px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    #languageSwitcher option {
+      background: #17233d;
+      color: #f8fafc;
     }
 
     .container {
@@ -82,6 +102,21 @@
       color: #a7b1c5;
       border-top: 1px solid #293750;
     }
+
+    @media (max-width: 500px) {
+      header {
+        padding: 18px 5%;
+      }
+
+      .container {
+        margin: 25px auto;
+        padding: 18px;
+      }
+
+      .lesson {
+        padding: 18px;
+      }
+    }
   </style>
 </head>
 
@@ -89,18 +124,27 @@
 
 <header>
   <a href="../../index.html">&lt;/&gt; CodeNest Academy</a>
+
+  <select id="languageSwitcher" aria-label="Choose language">
+    <option value="en">🇬🇧 English</option>
+    <option value="ti">🇪🇷 ትግርኛ</option>
+  </select>
 </header>
 
 <main class="container">
 
-  <p style="color:#a78bfa;">FREE BEGINNER COURSE</p>
+  <p style="color:#a78bfa;" data-i18n="courseLabel">
+    FREE BEGINNER COURSE
+  </p>
 
   <h1>HTML Fundamentals</h1>
 
-  <p class="note">
+  <p class="note" data-i18n="introduction">
     Welcome to your first coding course!
     Learn HTML from zero and build your first website.
   </p>
+
+  <!-- LESSONS REMAIN IN ENGLISH -->
 
   <section class="lesson">
     <h2>Lesson 1: What is HTML?</h2>
@@ -181,18 +225,60 @@
       Keep practicing and continue building your skills.
     </p>
 
-    <a class="button" href="../../index.html">
+    <a class="button" href="../../index.html" data-i18n="backButton">
       Back to Academy
     </a>
   </section>
 
 </main>
 
-<footer>
+<footer data-i18n="footer">
   &copy; 2026 CodeNest Academy. Learn. Build. Grow.
 </footer>
 
 <script>
+  const translations = {
+    en: {
+      courseLabel: "FREE BEGINNER COURSE",
+      introduction: "Welcome to your first coding course! Learn HTML from zero and build your first website.",
+      backButton: "Back to Academy",
+      footer: "© 2026 CodeNest Academy. Learn. Build. Grow."
+    },
+
+    ti: {
+      courseLabel: "ናጻ ናይ ጀመርቲ ኮርስ",
+      introduction: "ናብ ቀዳማይ ኮርስ ኮዲንግካ ብደሓን መጻእካ! HTML ካብ መሰረቱ ተማሃር፣ ቀዳማይ ዌብሳይትካ ድማ ስራሕ።",
+      backButton: "ናብ ኣካዳሚ ተመለስ",
+      footer: "© 2026 CodeNest Academy. ተማሃር። ስራሕ። ዓብይ።"
+    }
+  };
+
+  const languageSwitcher =
+    document.getElementById("languageSwitcher");
+
+  function changeLanguage(language) {
+    if (!translations[language]) return;
+
+    document.documentElement.lang = language;
+
+    document.querySelectorAll("[data-i18n]").forEach(element => {
+      const key = element.dataset.i18n;
+      element.textContent = translations[language][key];
+    });
+
+    localStorage.setItem("codenest-language", language);
+  }
+
+  const savedLanguage =
+    localStorage.getItem("codenest-language") || "en";
+
+  languageSwitcher.value = savedLanguage;
+  changeLanguage(savedLanguage);
+
+  languageSwitcher.addEventListener("change", function () {
+    changeLanguage(this.value);
+  });
+
   function checkAnswer(answer) {
     const result = document.getElementById("result");
 

@@ -36,123 +36,132 @@
         <span></span>
       </button>
 
-      <ul class="nav-menu" id="navMenu">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#courses">Courses</a></li>
-        <li><a href="#live-classes">Live Classes</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact" class="nav-button">Get Started</a></li>
-      </ul>
+     <ul class="nav-menu" id="navMenu">
+  <li><a href="#home" data-i18n="home">Home</a></li>
+  <li><a href="#about" data-i18n="about">About</a></li>
+  <li><a href="#courses" data-i18n="courses">Courses</a></li>
+  <li><a href="#live-classes" data-i18n="live">Live Classes</a></li>
+  <li><a href="#projects" data-i18n="projects">Projects</a></li>
+  <li><a href="#contact" class="nav-button" data-i18n="getStarted">Get Started</a></li>
+
+  <li class="language-item">
+    <select id="languageSwitcher" aria-label="Choose language">
+      <option value="en">🇬🇧 English</option>
+      <option value="ti">🇪🇷 ትግርኛ</option>
+    </select>
+  </li>
+</ul>
 
     </nav>
   </header>
 
   <main>
 
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
+    
+<!-- HERO SECTION -->
+<section class="hero" id="home">
 
-      <div class="container hero-grid">
+  <div class="container hero-grid">
 
-        <div class="hero-content">
+    <div class="hero-content">
 
-          <span class="eyebrow">
-            <span class="status-dot"></span>
-            YOUR FREE ONLINE CODING ACADEMY
-          </span>
+      <span class="eyebrow" data-i18n="heroEyebrow">
+        <span class="status-dot"></span>
+        YOUR FREE ONLINE CODING ACADEMY
+      </span>
 
-          <h1>
-            Start Your Coding
-            <span>Journey Today.</span>
-          </h1>
+      <h1>
+        <span data-i18n="heroTitle">Start Your Coding</span>
+        <span data-i18n="heroTitle2">Journey Today.</span>
+      </h1>
 
-          <p class="hero-description">
-            Learn HTML, CSS and JavaScript from zero.
-            Build real projects, improve your skills and
-            discover the world of web development.
-          </p>
+      <p class="hero-description" data-i18n="heroDescription">
+        Learn HTML, CSS and JavaScript from zero.
+        Build real projects, improve your skills and
+        discover the world of web development.
+      </p>
 
-          <div class="hero-buttons">
-            <a href="#courses" class="btn btn-primary">
-              Explore Free Courses →
-            </a>
+      <div class="hero-buttons">
+        <a href="#courses" class="btn btn-primary" data-i18n="heroButton1">
+          Explore Free Courses →
+        </a>
 
-            <a href="#about" class="btn btn-outline">
-              Discover Our Academy
-            </a>
-          </div>
+        <a href="#about" class="btn btn-outline" data-i18n="heroButton2">
+          Discover Our Academy
+        </a>
+      </div>
 
-          <div class="hero-stats">
-            <div>
-              <h3>100%</h3>
-              <p>Free learning</p>
-            </div>
-
-            <div>
-              <h3>3</h3>
-              <p>Beginner courses</p>
-            </div>
-
-            <div>
-              <h3>Weekly</h3>
-              <p>Live classes</p>
-            </div>
-          </div>
-
+      <div class="hero-stats">
+        <div>
+          <h3>100%</h3>
+          <p>Free learning</p>
         </div>
 
-        <div class="hero-visual">
+        <div>
+          <h3>3</h3>
+          <p>Beginner courses</p>
+        </div>
 
-          <div class="code-window">
+        <div>
+          <h3>Weekly</h3>
+          <p>Live classes</p>
+        </div>
+      </div>
 
-            <div class="window-header">
-              <div class="window-dots">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <span>index.html</span>
-            </div>
+    </div>
 
-            <div class="code-content">
-              <p><span class="purple">&lt;!DOCTYPE html&gt;</span></p>
-              <p><span class="purple">&lt;html&gt;</span></p>
-              <p class="indent"><span class="blue">&lt;head&gt;</span></p>
-              <p class="indent2"><span class="green">&lt;title&gt;</span></p>
-              <p class="indent2">My First Website</p>
-              <p class="indent2"><span class="green">&lt;/title&gt;</span></p>
-              <p class="indent"><span class="blue">&lt;/head&gt;</span></p>
-              <p class="indent"><span class="blue">&lt;body&gt;</span></p>
-              <p class="indent2"><span class="orange">&lt;h1&gt;</span></p>
-              <p class="indent2">Hello, World!</p>
-              <p class="indent2"><span class="orange">&lt;/h1&gt;</span></p>
-              <p class="indent2"><span class="green">&lt;p&gt;</span></p>
-              <p class="indent2">I am learning to code!</p>
-              <p class="indent2"><span class="green">&lt;/p&gt;</span></p>
-              <p class="indent"><span class="blue">&lt;/body&gt;</span></p>
-              <p><span class="purple">&lt;/html&gt;</span></p>
-            </div>
+    <div class="hero-visual">
 
-            <div class="code-footer">
-              <span class="status-dot"></span>
-              Ready to build something amazing
-            </div>
+      <div class="code-window">
 
+        <div class="window-header">
+          <div class="window-dots">
+            <span></span>
+            <span></span>
+            <span></span>
           </div>
+          <span>index.html</span>
+        </div>
 
-          <div class="floating-card">
-            <span>🚀</span>
-            <div>
-              <strong>Your journey starts here</strong>
-              <p>Learn. Practice. Build.</p>
-            </div>
-          </div>
+        <div class="code-content">
+          <p><span class="purple">&lt;!DOCTYPE html&gt;</span></p>
+          <p><span class="purple">&lt;html&gt;</span></p>
+          <p class="indent"><span class="blue">&lt;head&gt;</span></p>
+          <p class="indent2"><span class="green">&lt;title&gt;</span></p>
+          <p class="indent2">My First Website</p>
+          <p class="indent2"><span class="green">&lt;/title&gt;</span></p>
+          <p class="indent"><span class="blue">&lt;/head&gt;</span></p>
+          <p class="indent"><span class="blue">&lt;body&gt;</span></p>
+          <p class="indent2"><span class="orange">&lt;h1&gt;</span></p>
+          <p class="indent2">Hello, World!</p>
+          <p class="indent2"><span class="orange">&lt;/h1&gt;</span></p>
+          <p class="indent2"><span class="green">&lt;p&gt;</span></p>
+          <p class="indent2">I am learning to code!</p>
+          <p class="indent2"><span class="green">&lt;/p&gt;</span></p>
+          <p class="indent"><span class="blue">&lt;/body&gt;</span></p>
+          <p><span class="purple">&lt;/html&gt;</span></p>
+        </div>
 
+        <div class="code-footer">
+          <span class="status-dot"></span>
+          Ready to build something amazing
         </div>
 
       </div>
-    </section>
+
+      <div class="floating-card">
+        <span>🚀</span>
+        <div>
+          <strong>Your journey starts here</strong>
+          <p>Learn. Practice. Build.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
 
     <!-- ABOUT SECTION -->
     <section class="section about-section" id="about">
