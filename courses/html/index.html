@@ -10,129 +10,173 @@
   <style>
     * {
       box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
 
     body {
-      margin: 0;
       font-family: Arial, sans-serif;
       background: #0b1020;
-      color: #f8fafc;
+      color: #f1f5f9;
       line-height: 1.7;
     }
 
     header {
-      background: #111a30;
-      padding: 20px 7%;
-      border-bottom: 1px solid #293750;
+      background: #151b32;
+      padding: 18px 7%;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 15px;
       flex-wrap: wrap;
+      border-bottom: 1px solid #293451;
     }
 
     header a {
       color: #a78bfa;
       text-decoration: none;
+      font-size: 21px;
       font-weight: bold;
     }
 
-    #languageSwitcher {
-      background: #17233d;
-      color: #f8fafc;
-      border: 1px solid #8b5cf6;
+    select {
+      background: #242d49;
+      color: white;
+      padding: 9px 13px;
+      border: 1px solid #64748b;
       border-radius: 7px;
-      padding: 9px 12px;
-      font-size: 14px;
       cursor: pointer;
     }
 
     .container {
-      max-width: 850px;
-      margin: 50px auto;
-      padding: 25px;
+      width: 90%;
+      max-width: 950px;
+      margin: 35px auto;
     }
 
-    h1, h2 {
-      color: #a78bfa;
+    .intro {
+      background: linear-gradient(135deg, #29245a, #172554);
+      padding: 35px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+    }
+
+    .intro h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #c4b5fd;
     }
 
     .lesson {
-      background: #17233d;
-      padding: 25px;
+      background: #151b32;
+      border: 1px solid #293451;
       border-radius: 12px;
-      margin: 25px 0;
-      border: 1px solid #293750;
+      padding: 25px;
+      margin-bottom: 20px;
+    }
+
+    .lesson h2 {
+      color: #a78bfa;
+      margin-bottom: 12px;
+      font-size: 21px;
+    }
+
+    .lesson p {
+      margin-bottom: 12px;
+      color: #cbd5e1;
     }
 
     pre {
-      background: #080d19;
+      background: #080d1b;
       color: #86efac;
-      padding: 20px;
+      padding: 16px;
       border-radius: 8px;
       overflow-x: auto;
+      margin: 12px 0;
+      font-size: 14px;
     }
 
-    .button {
-      display: inline-block;
+    .practice {
+      background: #202b48;
+      border: 1px solid #475569;
+      padding: 25px;
+      border-radius: 12px;
+      margin-top: 30px;
+    }
+
+    .practice h2 {
+      color: #c4b5fd;
+      margin-bottom: 12px;
+    }
+
+    .answer {
+      display: block;
+      background: #151b32;
+      color: white;
+      border: 1px solid #475569;
+      padding: 12px;
+      border-radius: 7px;
+      margin: 10px 0;
+      cursor: pointer;
+      text-align: left;
+      width: 100%;
+    }
+
+    .answer:hover {
+      background: #34305e;
+    }
+
+    button.check {
       background: #8b5cf6;
       color: white;
-      padding: 12px 22px;
-      border-radius: 7px;
-      text-decoration: none;
+      padding: 11px 20px;
       border: none;
+      border-radius: 7px;
+      margin-top: 10px;
       cursor: pointer;
-      margin: 3px;
-    }
-
-    .button:hover {
-      background: #7040d6;
-    }
-
-    .button:disabled {
-      opacity: 0.55;
-      cursor: not-allowed;
-    }
-
-    .note {
-      color: #a7b1c5;
-    }
-
-    .question {
-      border-top: 1px solid #293750;
-      padding: 18px 0;
-    }
-
-    .question p {
       font-weight: bold;
     }
 
-    .feedback {
-      min-height: 24px;
+    #result {
+      margin-top: 15px;
       font-weight: bold;
     }
 
-    #practiceScore {
+    .congrats {
+      text-align: center;
+      padding: 30px;
+      margin: 30px 0;
+      background: #172554;
+      border-radius: 12px;
+    }
+
+    .congrats h2 {
       color: #86efac;
-      font-size: 20px;
-      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .back {
+      display: inline-block;
+      color: #c4b5fd;
+      text-decoration: none;
+      margin: 15px 0 30px;
     }
 
     footer {
+      background: #080d1b;
+      color: #94a3b8;
       text-align: center;
-      padding: 25px;
-      color: #a7b1c5;
-      border-top: 1px solid #293750;
+      padding: 22px;
+      margin-top: 40px;
     }
 
-    @media (max-width: 500px) {
-      header {
-        padding: 18px 5%;
+    @media (max-width: 600px) {
+      .intro {
+        padding: 23px;
       }
 
-      .container {
-        margin: 25px auto;
-        padding: 18px;
+      .intro h1 {
+        font-size: 26px;
       }
 
       .lesson {
@@ -145,481 +189,317 @@
 <body>
 
 <header>
-  <a href="../../index.html">&lt;/&gt; CodeNest Academy</a>
+  <a href="../../index.html">CodeNest Academy</a>
 
-  <select id="languageSwitcher" aria-label="Choose language">
-    <option value="en">🇬🇧 English</option>
-    <option value="ti">🇪🇷 ትግርኛ</option>
+  <select id="languageSelect" aria-label="Choose language">
+    <option value="en">English</option>
+    <option value="ti">ትግርኛ</option>
   </select>
 </header>
 
 <main class="container">
 
-  <p style="color:#a78bfa;">FREE BEGINNER COURSE</p>
-
-  <h1>HTML Fundamentals</h1>
-
-  <p class="note">
-    Welcome to your first coding course!
-    Learn HTML from zero and build your first website.
-  </p>
-
-  <!-- LESSON 1 -->
-  <section class="lesson">
-    <h2>Lesson 1: What is HTML?</h2>
-
-    <p>
-      HTML stands for HyperText Markup Language.
-      It is used to create the structure of web pages.
-    </p>
-
-    <p>
-      HTML tells the browser what content to display,
-      such as headings, paragraphs, images and links.
+  <section class="intro">
+    <h1 data-i18n="courseTitle">HTML Fundamentals</h1>
+    <p data-i18n="courseIntro">
+      Welcome to HTML Fundamentals! Learn how to create websites step by step.
     </p>
   </section>
 
-  <!-- LESSON 2 -->
   <section class="lesson">
-    <h2>Lesson 2: Your First HTML Document</h2>
+    <h2 data-i18n="lesson1">Lesson 1: What is HTML?</h2>
+    <p data-i18n="lesson1Text">
+      HTML stands for HyperText Markup Language. It is used to create the structure of web pages.
+    </p>
+    <pre><code>&lt;h1&gt;Hello World&lt;/h1&gt;
+&lt;p&gt;My first website.&lt;/p&gt;</code></pre>
+  </section>
 
-    <p>Every basic HTML page starts with this structure:</p>
-
+  <section class="lesson">
+    <h2 data-i18n="lesson2">Lesson 2: Your First HTML Document</h2>
+    <p data-i18n="lesson2Text">
+      Every HTML page has a basic structure. The DOCTYPE tells the browser that this is an HTML5 document.
+    </p>
     <pre><code>&lt;!DOCTYPE html&gt;
 &lt;html&gt;
 &lt;head&gt;
-  &lt;title&gt;My First Website&lt;/title&gt;
+  &lt;title&gt;My Website&lt;/title&gt;
 &lt;/head&gt;
 &lt;body&gt;
-  &lt;h1&gt;Hello, World!&lt;/h1&gt;
-  &lt;p&gt;I am learning HTML!&lt;/p&gt;
+  &lt;h1&gt;Hello!&lt;/h1&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre>
-
-    <p class="note">
-      Try typing this example in your own index.html file.
-    </p>
   </section>
 
-  <!-- LESSON 3 -->
   <section class="lesson">
-    <h2>Lesson 3: HTML Headings</h2>
-
-    <p>
-      HTML provides six heading levels, from h1 to h6.
-      The h1 element is the highest-level heading.
+    <h2 data-i18n="lesson3">Lesson 3: Headings</h2>
+    <p data-i18n="lesson3Text">
+      HTML has six heading levels, from h1 (largest) to h6 (smallest).
     </p>
-
     <pre><code>&lt;h1&gt;Main Heading&lt;/h1&gt;
-&lt;h2&gt;Second Heading&lt;/h2&gt;
-&lt;h3&gt;Third Heading&lt;/h3&gt;</code></pre>
+&lt;h2&gt;Subheading&lt;/h2&gt;
+&lt;h3&gt;Smaller Heading&lt;/h3&gt;</code></pre>
   </section>
 
-  <!-- LESSON 4 -->
   <section class="lesson">
-    <h2>Lesson 4: Paragraphs</h2>
-
-    <p>Use the p tag to create paragraphs.</p>
-
-    <pre><code>&lt;p&gt;
-  Welcome to CodeNest Academy.
-&lt;/p&gt;</code></pre>
-  </section>
-
-  <!-- LESSON 5 -->
-  <section class="lesson">
-    <h2>Lesson 5: HTML Links</h2>
-
-    <p>
-      Links allow visitors to move from one page to another.
-      Use the a tag to create a link.
+    <h2 data-i18n="lesson4">Lesson 4: Paragraphs</h2>
+    <p data-i18n="lesson4Text">
+      Use the p tag to write paragraphs of text on your website.
     </p>
+    <pre><code>&lt;p&gt;This is my first paragraph.&lt;/p&gt;
+&lt;p&gt;This is another paragraph.&lt;/p&gt;</code></pre>
+  </section>
 
-    <pre><code>&lt;a href="https://www.google.com"&gt;
-  Visit Google
+  <section class="lesson">
+    <h2 data-i18n="lesson5">Lesson 5: Links</h2>
+    <p data-i18n="lesson5Text">
+      The a tag creates links. The href attribute tells the browser where the link goes.
+    </p>
+    <pre><code>&lt;a href="https://example.com"&gt;
+  Visit Example
 &lt;/a&gt;</code></pre>
   </section>
 
-  <!-- LESSON 6 -->
   <section class="lesson">
-    <h2>Lesson 6: HTML Images</h2>
-
-    <p>
-      Use the img tag to display images on a web page.
-      The src attribute specifies the image location.
-      The alt attribute describes the image.
+    <h2 data-i18n="lesson6">Lesson 6: Images</h2>
+    <p data-i18n="lesson6Text">
+      Use the img tag to display an image. The alt attribute describes the image.
     </p>
-
-    <pre><code>&lt;img src="photo.jpg" alt="My photo"&gt;</code></pre>
+    <pre><code>&lt;img src="photo.jpg" alt="A beautiful view"&gt;</code></pre>
   </section>
 
-  <!-- LESSON 7 -->
   <section class="lesson">
-    <h2>Lesson 7: HTML Lists</h2>
-
-    <p>
+    <h2 data-i18n="lesson7">Lesson 7: Lists</h2>
+    <p data-i18n="lesson7Text">
       HTML supports ordered lists and unordered lists.
-      Use ol for numbered lists and ul for bullet lists.
     </p>
-
     <pre><code>&lt;ul&gt;
-  &lt;li&gt;HTML&lt;/li&gt;
-  &lt;li&gt;CSS&lt;/li&gt;
-  &lt;li&gt;JavaScript&lt;/li&gt;
-&lt;/ul&gt;</code></pre>
+  &lt;li&gt;Apple&lt;/li&gt;
+  &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;First&lt;/li&gt;
+  &lt;li&gt;Second&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
   </section>
 
-  <!-- LESSON 8 -->
   <section class="lesson">
-    <h2>Lesson 8: HTML Tables</h2>
-
-    <p>
+    <h2 data-i18n="lesson8">Lesson 8: Tables</h2>
+    <p data-i18n="lesson8Text">
       Tables organize information into rows and columns.
     </p>
-
     <pre><code>&lt;table&gt;
   &lt;tr&gt;
     &lt;th&gt;Name&lt;/th&gt;
     &lt;th&gt;Age&lt;/th&gt;
   &lt;/tr&gt;
   &lt;tr&gt;
-    &lt;td&gt;John&lt;/td&gt;
+    &lt;td&gt;Sara&lt;/td&gt;
     &lt;td&gt;20&lt;/td&gt;
   &lt;/tr&gt;
 &lt;/table&gt;</code></pre>
   </section>
 
-  <!-- LESSON 9 -->
   <section class="lesson">
-    <h2>Lesson 9: HTML Forms</h2>
-
-    <p>
-      Forms collect information from visitors.
-      They can contain text fields, buttons and other inputs.
+    <h2 data-i18n="lesson9">Lesson 9: Forms</h2>
+    <p data-i18n="lesson9Text">
+      Forms collect information from users, such as names and email addresses.
     </p>
-
     <pre><code>&lt;form&gt;
-  &lt;label for="name"&gt;Your name:&lt;/label&gt;
-  &lt;input type="text" id="name"&gt;
-  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+  &lt;label&gt;Your name:&lt;/label&gt;
+  &lt;input type="text"&gt;
+  &lt;button type="submit"&gt;Send&lt;/button&gt;
 &lt;/form&gt;</code></pre>
   </section>
 
-  <!-- LESSON 10 -->
   <section class="lesson">
-    <h2>Lesson 10: HTML Buttons</h2>
-
-    <p>
-      Buttons allow visitors to perform actions on a web page.
+    <h2 data-i18n="lesson10">Lesson 10: Buttons</h2>
+    <p data-i18n="lesson10Text">
+      Buttons allow users to perform actions on a webpage.
     </p>
-
-    <pre><code>&lt;button type="button"&gt;
-  Click Me
-&lt;/button&gt;</code></pre>
+    <pre><code>&lt;button&gt;Click Me&lt;/button&gt;</code></pre>
   </section>
 
-  <!-- LESSON 11 -->
   <section class="lesson">
-    <h2>Lesson 11: Semantic HTML</h2>
-
-    <p>
-      Semantic HTML elements describe the meaning of different
-      parts of a web page.
+    <h2 data-i18n="lesson11">Lesson 11: Semantic HTML</h2>
+    <p data-i18n="lesson11Text">
+      Semantic elements describe the meaning of content. Examples include header, nav, main, section, and footer.
     </p>
-
     <pre><code>&lt;header&gt;Website Header&lt;/header&gt;
 &lt;nav&gt;Navigation&lt;/nav&gt;
 &lt;main&gt;
-  &lt;article&gt;Main Content&lt;/article&gt;
+  &lt;section&gt;Main Content&lt;/section&gt;
 &lt;/main&gt;
 &lt;footer&gt;Website Footer&lt;/footer&gt;</code></pre>
   </section>
 
-  <!-- LESSON 12 -->
   <section class="lesson">
-    <h2>Lesson 12: Build Your First Website</h2>
-
-    <p>
-      Now combine what you have learned to create a simple
-      personal website.
+    <h2 data-i18n="lesson12">Lesson 12: Build Your First Website</h2>
+    <p data-i18n="lesson12Text">
+      Combine headings, paragraphs, links, and images to build a simple webpage.
     </p>
-
     <pre><code>&lt;!DOCTYPE html&gt;
 &lt;html&gt;
-&lt;head&gt;
-  &lt;title&gt;My Personal Website&lt;/title&gt;
-&lt;/head&gt;
 &lt;body&gt;
-  &lt;h1&gt;Welcome to My Website&lt;/h1&gt;
-  &lt;p&gt;My name is John.&lt;/p&gt;
-  &lt;a href="https://www.google.com"&gt;
-    Visit Google
-  &lt;/a&gt;
+  &lt;h1&gt;My First Website&lt;/h1&gt;
+  &lt;p&gt;Welcome to my website!&lt;/p&gt;
+  &lt;a href="https://example.com"&gt;Visit&lt;/a&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre>
-
-    <p class="note">
-      Congratulations! You have learned the basics of HTML.
-      Try building your own website.
-    </p>
   </section>
 
-  <!-- ORIGINAL PRACTICE EXERCISE -->
-  <section class="lesson">
-    <h2>Practice Exercise 1</h2>
+  <section class="practice">
+    <h2 data-i18n="practiceTitle">Practice Question</h2>
+    <p data-i18n="question">Which HTML tag creates the largest heading?</p>
 
-    <p>Which HTML tag creates the largest heading?</p>
-
-    <button class="button" onclick="checkAnswer('h1')">h1</button>
-    <button class="button" onclick="checkAnswer('p')">p</button>
-    <button class="button" onclick="checkAnswer('h6')">h6</button>
+    <button class="answer" onclick="checkAnswer('h1')">&lt;h1&gt;</button>
+    <button class="answer" onclick="checkAnswer('h6')">&lt;h6&gt;</button>
+    <button class="answer" onclick="checkAnswer('p')">&lt;p&gt;</button>
 
     <p id="result" aria-live="polite"></p>
   </section>
 
-  <!-- EXTRA PRACTICE QUESTIONS -->
-  <section class="lesson">
-    <h2>HTML Practice Quiz</h2>
-
-    <p>
-      Test what you have learned.
-      Answer all 10 questions and check your score.
+  <section class="congrats">
+    <h2 data-i18n="congratsTitle">Congratulations!</h2>
+    <p data-i18n="congratsText">
+      You have completed HTML Fundamentals. Keep practicing and continue learning!
     </p>
-
-    <div class="question" data-answer="b">
-      <p>1. What does HTML stand for?</p>
-      <button class="button" onclick="checkPractice(this, 'a')">a) Hyper Trainer Marking Language</button>
-      <button class="button" onclick="checkPractice(this, 'b')">b) HyperText Markup Language</button>
-      <button class="button" onclick="checkPractice(this, 'c')">c) High Text Machine Language</button>
-      <p class="feedback" aria-live="polite"></p>
-    </div>
-
-    <div class="question" data-answer="a">
-      <p>2. Which tag creates a paragraph?</p>
-      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;p&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;h1&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;img&gt;</button>
-      <p class="feedback" aria-live="polite"></p>
-    </div>
-
-    <div class="question" data-answer="c">
-      <p>3. Which tag creates a link?</p>
-      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;link&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;p&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;a&gt;</button>
-      <p class="feedback" aria-live="polite"></p>
-    </div>
-
-    <div class="question" data-answer="b">
-      <p>4. Which tag displays an image?</p>
-      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;picturetext&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;img&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;image&gt;</button>
-      <p class="feedback" aria-live="polite"></p>
-    </div>
-
-    <div class="question" data-answer="a">
-      <p>5. Which tag creates an unordered list?</p>
-      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;ul&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;ol&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;li&gt;</button>
-      <p class="feedback" aria-live="polite"></p>
-    </div>
-
-    <div class="question" data-answer="c">
-      <p>6. Which tag creates a table row?</p>
-      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;td&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;th&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;tr&gt;</button>
-      <p class="feedback" aria-live="polite"></p>
-    </div>
-
-    <div class="question" data-answer="b">
-      <p>7. Which tag creates a text input?</p>
-      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;text&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;input&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;formtext&gt;</button>
-      <p class="feedback" aria-live="polite"></p>
-    </div>
-
-    <div class="question" data-answer="a">
-      <p>8. Which tag creates a button?</p>
-      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;button&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;click&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;btntext&gt;</button>
-      <p class="feedback" aria-live="polite"></p>
-    </div>
-
-    <div class="question" data-answer="c">
-      <p>9. Which tag represents the main content of a page?</p>
-      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;footer&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;aside&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;main&gt;</button>
-      <p class="feedback" aria-live="polite"></p>
-    </div>
-
-    <div class="question" data-answer="b">
-      <p>10. Which declaration identifies an HTML5 document?</p>
-      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;html5&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;!DOCTYPE html&gt;</button>
-      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;document&gt;</button>
-      <p class="feedback" aria-live="polite"></p>
-    </div>
-
-    <p id="practiceScore" aria-live="polite">
-      Score: 0 / 10
-    </p>
-
-    <button class="button" onclick="resetPractice()">
-      Try Again
-    </button>
   </section>
 
-  <!-- CONGRATULATIONS -->
-  <section class="lesson">
-    <h2>Congratulations!</h2>
-
-    <p>
-      You have completed the HTML Fundamentals lessons.
-      Keep practicing and continue building your skills.
-    </p>
-
-    <a class="button" href="../../index.html">
-      Back to Academy
-    </a>
-  </section>
+  <a class="back" href="../../index.html" data-i18n="backLink">
+    ← Back to Courses
+  </a>
 
 </main>
 
 <footer>
-  © 2026 CodeNest Academy. Learn. Build. Grow.
+  <p data-i18n="footerText">© 2026 CodeNest Academy. Learn, Build, Grow.</p>
 </footer>
 
 <script>
-  // LANGUAGE SWITCHER
-  const languageSwitcher =
-    document.getElementById("languageSwitcher");
+  const translations = {
+    en: {
+      courseTitle: "HTML Fundamentals",
+      courseIntro: "Welcome to HTML Fundamentals! Learn how to create websites step by step.",
+      lesson1: "Lesson 1: What is HTML?",
+      lesson1Text: "HTML stands for HyperText Markup Language. It is used to create the structure of web pages.",
+      lesson2: "Lesson 2: Your First HTML Document",
+      lesson2Text: "Every HTML page has a basic structure. The DOCTYPE tells the browser that this is an HTML5 document.",
+      lesson3: "Lesson 3: Headings",
+      lesson3Text: "HTML has six heading levels, from h1 (largest) to h6 (smallest).",
+      lesson4: "Lesson 4: Paragraphs",
+      lesson4Text: "Use the p tag to write paragraphs of text on your website.",
+      lesson5: "Lesson 5: Links",
+      lesson5Text: "The a tag creates links. The href attribute tells the browser where the link goes.",
+      lesson6: "Lesson 6: Images",
+      lesson6Text: "Use the img tag to display an image. The alt attribute describes the image.",
+      lesson7: "Lesson 7: Lists",
+      lesson7Text: "HTML supports ordered lists and unordered lists.",
+      lesson8: "Lesson 8: Tables",
+      lesson8Text: "Tables organize information into rows and columns.",
+      lesson9: "Lesson 9: Forms",
+      lesson9Text: "Forms collect information from users, such as names and email addresses.",
+      lesson10: "Lesson 10: Buttons",
+      lesson10Text: "Buttons allow users to perform actions on a webpage.",
+      lesson11: "Lesson 11: Semantic HTML",
+      lesson11Text: "Semantic elements describe the meaning of content. Examples include header, nav, main, section, and footer.",
+      lesson12: "Lesson 12: Build Your First Website",
+      lesson12Text: "Combine headings, paragraphs, links, and images to build a simple webpage.",
+      practiceTitle: "Practice Question",
+      question: "Which HTML tag creates the largest heading?",
+      correct: "Correct! Well done!",
+      incorrect: "Not quite. Try again!",
+      congratsTitle: "Congratulations!",
+      congratsText: "You have completed HTML Fundamentals. Keep practicing and continue learning!",
+      backLink: "← Back to Courses",
+      footerText: "© 2026 CodeNest Academy. Learn, Build, Grow."
+    },
+
+    ti: {
+      courseTitle: "መሰረታዊ ትምህርቲ HTML",
+      courseIntro: "እንቋዕ ናብ መሰረታዊ ትምህርቲ HTML ብደሓን መጻእኩም! ወብሳይት ብደረጃ ብደረጃ ከመይ ከም እትሃንጹ ተማሃሩ።",
+      lesson1: "ትምህርቲ 1፡ HTML እንታይ እዩ?",
+      lesson1Text: "HTML ማለት HyperText Markup Language እዩ። ንቅርጺ ናይ ወብ ገጻት ንምህናጽ ይጥቀም።",
+      lesson2: "ትምህርቲ 2፡ ቀዳማይ HTML ሰነድካ",
+      lesson2Text: "ነፍሲ ወከፍ HTML ገጽ መሰረታዊ ቅርጺ ኣለዎ። DOCTYPE እቲ ሰነድ HTML5 ምዃኑ ንብራውዘር ይሕብር።",
+      lesson3: "ትምህርቲ 3፡ ኣርእስታት",
+      lesson3Text: "HTML ሽዱሽተ ደረጃታት ኣርእስቲ ኣለዎ። h1 ዝዓበየ እዩ፣ h6 ድማ ዝነኣሰ እዩ።",
+      lesson4: "ትምህርቲ 4፡ ሕጡበ-ጽሑፋት",
+      lesson4Text: "ኣብ ወብሳይትካ ሕጡበ-ጽሑፋት ንምጽሓፍ p ታግ ተጠቐም።",
+      lesson5: "ትምህርቲ 5፡ መራኸቢታት",
+      lesson5Text: "a ታግ መራኸቢ ሊንክ ይፈጥር። href ኣትሪቢዩት እቲ ሊንክ ናበይ ከም ዝኸይድ ይሕብር።",
+      lesson6: "ትምህርቲ 6፡ ስእልታት",
+      lesson6Text: "ስእሊ ንምርኣይ img ታግ ተጠቐም። alt ኣትሪቢዩት ንስእሊ ይገልጽ።",
+      lesson7: "ትምህርቲ 7፡ ዝርዝራት",
+      lesson7Text: "HTML ብቁጽሪ ዝተሰርዑን ብነጥቢ ዝተሰርዑን ዝርዝራት ይድግፍ።",
+      lesson8: "ትምህርቲ 8፡ ሰደቓታት",
+      lesson8Text: "ሰደቓታት ሓበሬታ ኣብ ረድፍታትን ዓምድታትን የዳልዉ።",
+      lesson9: "ትምህርቲ 9፡ ፎርማት",
+      lesson9Text: "ፎርማት ካብ ተጠቀምቲ ከም ስምን ኢመይልን ዝኣመሰሉ ሓበሬታታት ይእክቡ።",
+      lesson10: "ትምህርቲ 10፡ መጠወቒታት",
+      lesson10Text: "መጠወቒታት ተጠቀምቲ ኣብ ወብ ገጽ ተግባራት ክፍጽሙ የኽእሉ።",
+      lesson11: "ትምህርቲ 11፡ ትርጉም ዘለዎ HTML",
+      lesson11Text: "Semantic elements ትርጉም ናይ ትሕዝቶ ይገልጹ። ኣብነታት header፣ nav፣ main፣ sectionን footerን እዮም።",
+      lesson12: "ትምህርቲ 12፡ ቀዳማይ ወብሳይትካ ህነጽ",
+      lesson12Text: "ኣርእስታት፣ ሕጡበ-ጽሑፋት፣ መራኸቢታትን ስእልታትን ብምውህሃድ ቀሊል ወብ ገጽ ህነጽ።",
+      practiceTitle: "ልምምድ",
+      question: "እቲ ዝዓበየ ኣርእስቲ ዝፈጥር HTML ታግ ኣየናይ እዩ?",
+      correct: "ትኽክል! ጽቡቕ ስራሕ!",
+      incorrect: "ጌና ኣይኮነን። እንደገና ፈትን!",
+      congratsTitle: "እንቋዕ ሓጎሰካ!",
+      congratsText: "መሰረታዊ ትምህርቲ HTML ወዲእካዮ። ልምምድካ ቀጽልን ተወሳኺ ተማሃርን!",
+      backLink: "← ናብ ኮርሳት ተመለስ",
+      footerText: "© 2026 CodeNest Academy። ተማሃር፣ ህነጽ፣ ዓቢ።"
+    }
+  };
 
   let currentLanguage = "en";
 
   function changeLanguage(language) {
-    currentLanguage = language;
-    document.documentElement.lang = language;
+    currentLanguage = translations[language] ? language : "en";
 
-    document.getElementById("result").textContent = "";
-    localStorage.setItem("codenest-language", language);
+    document.documentElement.lang = currentLanguage;
+
+    document.querySelectorAll("[data-i18n]").forEach(element => {
+      const key = element.dataset.i18n;
+      const translatedText = translations[currentLanguage][key];
+
+      if (translatedText) {
+        element.textContent = translatedText;
+      }
+    });
+
+    localStorage.setItem("codenest-language", currentLanguage);
+
+    document.getElementById("languageSelect").value = currentLanguage;
+
+    // Update the practice result if it is already visible.
+    const result = document.getElementById("result");
+    if (result.dataset.status) {
+      result.textContent = translations[currentLanguage][result.dataset.status];
+    }
   }
 
-  const savedLanguage =
-    localStorage.getItem("codenest-language") || "en";
-
-  languageSwitcher.value =
-    savedLanguage === "ti" ? "ti" : "en";
-
-  changeLanguage(languageSwitcher.value);
-
-  languageSwitcher.addEventListener("change", function () {
-    changeLanguage(this.value);
-  });
-
-  // ORIGINAL PRACTICE QUESTION
   function checkAnswer(answer) {
     const result = document.getElementById("result");
 
     if (answer === "h1") {
-      result.textContent =
-        currentLanguage === "ti"
-          ? "ቅኑዕ! h1 እቲ ዝዓበየ ርእሲ እዩ።"
-          : "Correct! h1 is the largest heading.";
-
-      result.style.color = "#4ade80";
+      result.dataset.status = "correct";
     } else {
-      result.textContent =
-        currentLanguage === "ti"
-          ? "ጌና ኣይተሳኻዕካን። እንደገና ፈትን!"
-          : "Not quite. Try again!";
-
-      result.style.color = "#fb923c";
+      result.dataset.status = "incorrect";
     }
+
+    result.textContent = translations[currentLanguage][result.dataset.status];
   }
 
-  // EXTRA PRACTICE QUIZ
-  let score = 0;
-  let answeredQuestions = 0;
+  document.getElementById("languageSelect").addEventListener("change", function () {
+    changeLanguage(this.value);
+  });
 
-  function checkPractice(button, selectedAnswer) {
-    const question = button.closest(".question");
-
-    if (question.dataset.answered === "true") {
-      return;
-    }
-
-    question.dataset.answered = "true";
-    answeredQuestions++;
-
-    const correctAnswer = question.dataset.answer;
-    const feedback = question.querySelector(".feedback");
-    const buttons = question.querySelectorAll("button");
-
-    buttons.forEach(btn => {
-      btn.disabled = true;
-    });
-
-    if (selectedAnswer === correctAnswer) {
-      score++;
-
-      feedback.textContent =
-        currentLanguage === "ti"
-          ? "ቅኑዕ! ጽቡቕ ስራሕ።"
-          : "Correct! Well done.";
-
-      feedback.style.color = "#4ade80";
-    } else {
-      feedback.textContent =
-        currentLanguage === "ti"
-          ? "ትኽክል ኣይኮነን። ቅኑዕ መልሲ፦ " + correctAnswer
-          : "Incorrect. Correct answer: " + correctAnswer;
-
-      feedback.style.color = "#fb923c";
-    }
-
-    document.getElementById("practiceScore").textContent =
-      "Score: " + score + " / 10";
-
-    if (answeredQuestions === 10) {
-      const percentage = score * 10;
-
-      document.getElementById("practiceScore").textContent +=
-        " — " + percentage + "%";
-
-      if (score >= 7) {
-        feedback.textContent +=
-          currentLanguage === "ti"
-            ? " እንቋዕ ሓጎሰካ!"
-            : " Excellent work!";
-      }
-    }
-  }
-
-  // RESET QUIZ
-  function resetPractice() {
-    score = 0;
-    answeredQuestions = 0;
-
-    document.querySelectorAll(".question").forEach(question => {
-      question.dataset.answered = "false";
-
-      question.querySelectorAll("button").forEach(button => {
-        button.disabled = false;
-      });
-
-      const feedback = question.querySelector(".feedback");
-      feedback.textContent = "";
-    });
-
-    document.getElementById("practiceScore").textContent =
-      "Score: 0 / 10";
-  }
+  // Restore the learner's saved language when the page opens.
+  const savedLanguage = localStorage.getItem("codenest-language") || "en";
+  changeLanguage(savedLanguage);
 </script>
 
 </body>
