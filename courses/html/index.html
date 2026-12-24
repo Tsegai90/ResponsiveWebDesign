@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -96,7 +95,8 @@
       font-size: 14px;
     }
 
-    .practice {
+    .practice,
+    .quiz {
       background: #202b48;
       border: 1px solid #475569;
       padding: 25px;
@@ -104,7 +104,8 @@
       margin-top: 30px;
     }
 
-    .practice h2 {
+    .practice h2,
+    .quiz h2 {
       color: #c4b5fd;
       margin-bottom: 12px;
     }
@@ -126,7 +127,8 @@
       background: #34305e;
     }
 
-    button.check {
+    button.check,
+    .quiz-button {
       background: #8b5cf6;
       color: white;
       padding: 11px 20px;
@@ -135,11 +137,67 @@
       margin-top: 10px;
       cursor: pointer;
       font-weight: bold;
+      font-size: 15px;
     }
 
-    #result {
+    button.check:hover,
+    .quiz-button:hover {
+      background: #7c3aed;
+    }
+
+    #result,
+    #quizResult {
       margin-top: 15px;
       font-weight: bold;
+    }
+
+    .quiz-question {
+      background: #151b32;
+      border: 1px solid #394563;
+      padding: 17px;
+      border-radius: 9px;
+      margin: 17px 0;
+    }
+
+    .quiz-question h3 {
+      color: #c4b5fd;
+      font-size: 17px;
+      margin-bottom: 12px;
+    }
+
+    .quiz-option {
+      display: block;
+      padding: 8px 10px;
+      margin: 7px 0;
+      border-radius: 6px;
+      background: #202b48;
+      cursor: pointer;
+    }
+
+    .quiz-option:hover {
+      background: #34305e;
+    }
+
+    .quiz-option input {
+      margin-right: 9px;
+      accent-color: #8b5cf6;
+    }
+
+    .quiz-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .quiz-buttons button {
+      margin-top: 15px;
+    }
+
+    #quizResult {
+      background: #151b32;
+      padding: 14px;
+      border-radius: 8px;
+      min-height: 50px;
     }
 
     .congrats {
@@ -179,8 +237,14 @@
         font-size: 26px;
       }
 
-      .lesson {
+      .lesson,
+      .practice,
+      .quiz {
         padding: 18px;
+      }
+
+      .container {
+        width: 94%;
       }
     }
   </style>
@@ -349,6 +413,7 @@
 &lt;/html&gt;</code></pre>
   </section>
 
+  <!-- PRACTICE QUESTION -->
   <section class="practice">
     <h2 data-i18n="practiceTitle">Practice Question</h2>
     <p data-i18n="question">Which HTML tag creates the largest heading?</p>
@@ -358,6 +423,31 @@
     <button class="answer" onclick="checkAnswer('p')">&lt;p&gt;</button>
 
     <p id="result" aria-live="polite"></p>
+  </section>
+
+  <!-- 10-QUESTION QUIZ -->
+  <section class="quiz" id="htmlQuiz">
+    <h2 data-i18n="quizTitle">HTML Practice Quiz</h2>
+
+    <p data-i18n="quizIntro">
+      Test what you have learned. Answer all 10 questions and submit your answers.
+    </p>
+
+    <div id="quizQuestions"></div>
+
+    <div class="quiz-buttons">
+      <button class="quiz-button" type="button" onclick="submitQuiz()" data-i18n="submitQuiz">
+        Submit Answers
+      </button>
+
+      <button class="quiz-button" type="button" onclick="resetQuiz()" data-i18n="tryAgain">
+        Try Again
+      </button>
+    </div>
+
+    <p id="quizResult" aria-live="polite" data-i18n="quizInitial">
+      Score: 0 / 10
+    </p>
   </section>
 
   <section class="congrats">
@@ -406,10 +496,23 @@
       lesson11Text: "Semantic elements describe the meaning of content. Examples include header, nav, main, section, and footer.",
       lesson12: "Lesson 12: Build Your First Website",
       lesson12Text: "Combine headings, paragraphs, links, and images to build a simple webpage.",
+
       practiceTitle: "Practice Question",
       question: "Which HTML tag creates the largest heading?",
       correct: "Correct! Well done!",
       incorrect: "Not quite. Try again!",
+
+      quizTitle: "HTML Practice Quiz",
+      quizIntro: "Test what you have learned. Answer all 10 questions and submit your answers.",
+      submitQuiz: "Submit Answers",
+      tryAgain: "Try Again",
+      quizInitial: "Score: 0 / 10",
+      quizUnanswered: "Please answer all 10 questions before submitting.",
+      quizScore: "Your score: ",
+      quizExcellent: "Excellent work!",
+      quizGood: "Good job! Keep practicing.",
+      quizKeepTrying: "Keep learning. Review the lessons and try again.",
+
       congratsTitle: "Congratulations!",
       congratsText: "You have completed HTML Fundamentals. Keep practicing and continue learning!",
       backLink: "← Back to Courses",
@@ -443,10 +546,23 @@
       lesson11Text: "Semantic elements ትርጉም ናይ ትሕዝቶ ይገልጹ። ኣብነታት header፣ nav፣ main፣ sectionን footerን እዮም።",
       lesson12: "ትምህርቲ 12፡ ቀዳማይ ወብሳይትካ ህነጽ",
       lesson12Text: "ኣርእስታት፣ ሕጡበ-ጽሑፋት፣ መራኸቢታትን ስእልታትን ብምውህሃድ ቀሊል ወብ ገጽ ህነጽ።",
+
       practiceTitle: "ልምምድ",
       question: "እቲ ዝዓበየ ኣርእስቲ ዝፈጥር HTML ታግ ኣየናይ እዩ?",
       correct: "ትኽክል! ጽቡቕ ስራሕ!",
       incorrect: "ጌና ኣይኮነን። እንደገና ፈትን!",
+
+      quizTitle: "ፈተና ልምምድ HTML",
+      quizIntro: "ዝተማሃርካዮ ፈትን። ኩሎም 10 ሕቶታት መልስ።",
+      submitQuiz: "መልስታት ኣቕርብ",
+      tryAgain: "እንደገና ፈትን",
+      quizInitial: "ነጥቢ፦ 0 / 10",
+      quizUnanswered: "ቅድሚ ምቕራብካ ኩሎም 10 ሕቶታት መልስ።",
+      quizScore: "ውጽኢትካ፦ ",
+      quizExcellent: "ብሉጽ ስራሕ!",
+      quizGood: "ጽቡቕ ስራሕ! ልምምድ ቀጽል።",
+      quizKeepTrying: "ተማሃር ቀጽል። ትምህርትታት ደጊምካ ኣንብብ።",
+
       congratsTitle: "እንቋዕ ሓጎሰካ!",
       congratsText: "መሰረታዊ ትምህርቲ HTML ወዲእካዮ። ልምምድካ ቀጽልን ተወሳኺ ተማሃርን!",
       backLink: "← ናብ ኮርሳት ተመለስ",
@@ -454,7 +570,103 @@
     }
   };
 
+  // Quiz questions. The code examples remain the same in both languages.
+  const quizData = [
+    {
+      question: {
+        en: "What does HTML stand for?",
+        ti: "HTML እንታይ ማለት እዩ?"
+      },
+      options: [
+        "HyperText Markup Language",
+        "HighText Machine Language",
+        "Home Tool Markup Language",
+        "Hyperlinks Text Management Language"
+      ],
+      answer: 0
+    },
+    {
+      question: {
+        en: "Which tag creates the largest heading?",
+        ti: "ዝዓበየ ኣርእስቲ ዝፈጥር ታግ ኣየናይ እዩ?"
+      },
+      options: ["<h6>", "<h1>", "<head>", "<title>"],
+      answer: 1
+    },
+    {
+      question: {
+        en: "Which HTML tag creates a paragraph?",
+        ti: "ሕጡበ-ጽሑፍ ዝፈጥር HTML ታግ ኣየናይ እዩ?"
+      },
+      options: ["<h1>", "<p>", "<img>", "<br>"],
+      answer: 1
+    },
+    {
+      question: {
+        en: "Which tag creates a link?",
+        ti: "መራኸቢ ሊንክ ዝፈጥር ታግ ኣየናይ እዩ?"
+      },
+      options: ["<link>", "<a>", "<href>", "<url>"],
+      answer: 1
+    },
+    {
+      question: {
+        en: "Which attribute specifies the location of an image?",
+        ti: "ቦታ ስእሊ ዝሕብር attribute ኣየናይ እዩ?"
+      },
+      options: ["href", "alt", "src", "link"],
+      answer: 2
+    },
+    {
+      question: {
+        en: "Which tag creates an unordered list?",
+        ti: "ዘይተሰርዐ ዝርዝር ዝፈጥር ታግ ኣየናይ እዩ?"
+      },
+      options: ["<ol>", "<ul>", "<li>", "<list>"],
+      answer: 1
+    },
+    {
+      question: {
+        en: "Which tag creates a button?",
+        ti: "መጠወቒ ዝፈጥር ታግ ኣየናይ እዩ?"
+      },
+      options: ["<click>", "<input>", "<button>", "<press>"],
+      answer: 2
+    },
+    {
+      question: {
+        en: "Which element contains the visible page content?",
+        ti: "እቲ ኣብ ገጽ ዝረአ ትሕዝቶ ዝሓዘ element ኣየናይ እዩ?"
+      },
+      options: ["<head>", "<body>", "<title>", "<meta>"],
+      answer: 1
+    },
+    {
+      question: {
+        en: "Which tag is used to create a form?",
+        ti: "ቅጥዒ ንምፍጣር ዝጥቀም ታግ ኣየናይ እዩ?"
+      },
+      options: ["<form>", "<table>", "<section>", "<footer>"],
+      answer: 0
+    },
+    {
+      question: {
+        en: "Which declaration identifies an HTML5 document?",
+        ti: "ሰነድ HTML5 ምዃኑ ዝሕብር declaration ኣየናይ እዩ?"
+      },
+      options: [
+        "<html5>",
+        "<DOCTYPE>",
+        "<!DOCTYPE html>",
+        "<document>"
+      ],
+      answer: 2
+    }
+  ];
+
   let currentLanguage = "en";
+  let quizSubmitted = false;
+  let savedAnswers = {};
 
   function changeLanguage(language) {
     currentLanguage = translations[language] ? language : "en";
@@ -470,15 +682,24 @@
       }
     });
 
-    localStorage.setItem("codenest-language", currentLanguage);
+    try {
+      localStorage.setItem("codenest-language", currentLanguage);
+    } catch (error) {
+      // The page still works if browser storage is unavailable.
+    }
 
     document.getElementById("languageSelect").value = currentLanguage;
 
-    // Update the practice result if it is already visible.
+    // Update the existing practice feedback in the selected language.
     const result = document.getElementById("result");
+
     if (result.dataset.status) {
       result.textContent = translations[currentLanguage][result.dataset.status];
     }
+
+    // Re-render quiz text in the selected language.
+    // The learner's selected answers are preserved.
+    renderQuiz();
   }
 
   function checkAnswer(answer) {
@@ -493,12 +714,121 @@
     result.textContent = translations[currentLanguage][result.dataset.status];
   }
 
+  function renderQuiz() {
+    const container = document.getElementById("quizQuestions");
+    container.replaceChildren();
+
+    quizData.forEach((question, questionIndex) => {
+      const questionBox = document.createElement("div");
+      questionBox.className = "quiz-question";
+
+      const heading = document.createElement("h3");
+      heading.textContent =
+        (questionIndex + 1) + ". " + question.question[currentLanguage];
+
+      questionBox.appendChild(heading);
+
+      question.options.forEach((option, optionIndex) => {
+        const label = document.createElement("label");
+        label.className = "quiz-option";
+
+        const radio = document.createElement("input");
+        radio.type = "radio";
+        radio.name = "question" + questionIndex;
+        radio.value = optionIndex;
+
+        if (savedAnswers[questionIndex] === optionIndex) {
+          radio.checked = true;
+        }
+
+        radio.disabled = quizSubmitted;
+
+        radio.addEventListener("change", function () {
+          savedAnswers[questionIndex] = optionIndex;
+        });
+
+        const optionText = document.createTextNode(option);
+
+        label.appendChild(radio);
+        label.appendChild(optionText);
+        questionBox.appendChild(label);
+      });
+
+      container.appendChild(questionBox);
+    });
+  }
+
+  function submitQuiz() {
+    let score = 0;
+    let unanswered = false;
+
+    quizData.forEach((question, index) => {
+      const selected = document.querySelector(
+        'input[name="question' + index + '"]:checked'
+      );
+
+      if (!selected) {
+        unanswered = true;
+      } else if (Number(selected.value) === question.answer) {
+        score++;
+      }
+    });
+
+    const result = document.getElementById("quizResult");
+    const language = translations[currentLanguage];
+
+    if (unanswered) {
+      result.textContent = language.quizUnanswered;
+      result.style.color = "#fca5a5";
+      return;
+    }
+
+    quizSubmitted = true;
+
+    let feedback;
+
+    if (score >= 8) {
+      feedback = language.quizExcellent;
+      result.style.color = "#86efac";
+    } else if (score >= 5) {
+      feedback = language.quizGood;
+      result.style.color = "#facc15";
+    } else {
+      feedback = language.quizKeepTrying;
+      result.style.color = "#fca5a5";
+    }
+
+    result.textContent =
+      language.quizScore + score + " / 10 — " + feedback;
+
+    // Lock answers after submitting until Try Again is pressed.
+    renderQuiz();
+  }
+
+  function resetQuiz() {
+    savedAnswers = {};
+    quizSubmitted = false;
+
+    const result = document.getElementById("quizResult");
+    result.textContent = translations[currentLanguage].quizInitial;
+    result.style.color = "#f1f5f9";
+
+    renderQuiz();
+  }
+
   document.getElementById("languageSelect").addEventListener("change", function () {
     changeLanguage(this.value);
   });
 
   // Restore the learner's saved language when the page opens.
-  const savedLanguage = localStorage.getItem("codenest-language") || "en";
+  let savedLanguage = "en";
+
+  try {
+    savedLanguage = localStorage.getItem("codenest-language") || "en";
+  } catch (error) {
+    savedLanguage = "en";
+  }
+
   changeLanguage(savedLanguage);
 </script>
 
