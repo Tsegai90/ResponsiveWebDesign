@@ -1,63 +1,525 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ናይ ቡና ሜኑ(coffee menu)</title>
-    <link href="styles.css" rel="stylesheet"/>
-  </head>
-  <body>
-    <div class="menu">
-      <main>
-        <h1> ቤት ቡና ጸጋይ (Tsegai coffee shop) </h1>
-        <p class="established"> ዝተጀመረሉ(Est). 2020</p>
-        <hr>
-        <section>
-          <h2>(ቡና)</h2>
-          <img src="https://cdn.freecodecamp.org/curriculum/css-cafe/coffee.jpg" alt="coffee icon"/>
-          <article class="item">
-            <p class="flavor">ፍረንች ቨኒላ(french vanilla) </p><p class="price">3.00</p>
-          </article>
-          <article class="item">
-            <p class="flavor">ካራመል ማክያቶ(caramel macchiato) </p><p class="price">3.75</p>
-          </article>
-          <article class="item">
-            <p class="flavor">ፓምፒኪን ስፓይስ(pumpkin spice) </p><p class="price">3.50</p>
-          </article>
-          <article class="item">
-            <p class="flavor">ሀይዝልናት(hazelnut) </p><p class="price">4.00</p>
-          </article>
-          <article class="item">
-            <p class="flavor">ሞካ(mocha) </p><p class="price">4.50</p>
-          </article>
-        </section>
-        <section>
-          <h2>ድዘርትስ(መግቢ)(Desserts)</h2>
-          <img src="https://cdn.freecodecamp.org/curriculum/css-cafe/pie.jpg" alt="pie icon"/>
-          <article class="item">
-            <p class="dessert">ዶናት(donut) </p><p class="price">1.50</p>
-          </article>
-          <article class="item">
-            <p class="dessert">ቸሪ ፓይ(cherry pie) </p><p class="price">2.75</p>
-          </article>
-          <article class="item">
-            <p class="dessert">ቺዝ ኬክ(cheesecake) </p><p class="price">3.00</p>
-          </article>
-          <article class="item">
-            <p class="dessert">ሲንምን ሮል(cinamon roll) </p><p class="price">2.50</p>
-          </article>
-        </section>
-      </main>
-      <hr class="bottom-line">
-      <footer>
-        <address>
-          <p>
-            <a href="https://github.com/Tsegai90/ResponsiveWebDesign" target="_blank">ናብ ወብሳይተይ ጠውቂኩም ክትከዱ ትኽሉ ኢኹም
-              (visit my portfolio website)</a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="CodeNest Academy offers free beginner-friendly HTML, CSS and JavaScript courses, practical projects and weekly live classes.">
+
+  <meta name="theme-color" content="#0b1020">
+
+  <title>CodeNest Academy | Learn Web Development for Free</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="header">
+    <nav class="navbar container">
+
+      <a href="#home" class="logo">
+        <span class="logo-icon">&lt;/&gt;</span>
+        CodeNest<span class="logo-accent">Academy</span>
+      </a>
+
+      <button class="menu-toggle"
+              id="menuToggle"
+              aria-label="Open navigation"
+              aria-expanded="false"
+              aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#live-classes">Live Classes</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-button">Get Started</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+
+          <span class="eyebrow">
+            <span class="status-dot"></span>
+            YOUR FREE ONLINE CODING ACADEMY
+          </span>
+
+          <h1>
+            Start Your Coding
+            <span>Journey Today.</span>
+          </h1>
+
+          <p class="hero-description">
+            Learn HTML, CSS and JavaScript from zero.
+            Build real projects, improve your skills and
+            discover the world of web development.
           </p>
-          <p class="address">ደቨረክ(DevRK)</p>
-        </address>
-      </footer>
+
+          <div class="hero-buttons">
+            <a href="#courses" class="btn btn-primary">
+              Explore Free Courses →
+            </a>
+
+            <a href="#about" class="btn btn-outline">
+              Discover Our Academy
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <h3>100%</h3>
+              <p>Free learning</p>
+            </div>
+
+            <div>
+              <h3>3</h3>
+              <p>Beginner courses</p>
+            </div>
+
+            <div>
+              <h3>Weekly</h3>
+              <p>Live classes</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+          <div class="code-window">
+
+            <div class="window-header">
+              <div class="window-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span>index.html</span>
+            </div>
+
+            <div class="code-content">
+              <p><span class="purple">&lt;!DOCTYPE html&gt;</span></p>
+              <p><span class="purple">&lt;html&gt;</span></p>
+              <p class="indent"><span class="blue">&lt;head&gt;</span></p>
+              <p class="indent2"><span class="green">&lt;title&gt;</span></p>
+              <p class="indent2">My First Website</p>
+              <p class="indent2"><span class="green">&lt;/title&gt;</span></p>
+              <p class="indent"><span class="blue">&lt;/head&gt;</span></p>
+              <p class="indent"><span class="blue">&lt;body&gt;</span></p>
+              <p class="indent2"><span class="orange">&lt;h1&gt;</span></p>
+              <p class="indent2">Hello, World!</p>
+              <p class="indent2"><span class="orange">&lt;/h1&gt;</span></p>
+              <p class="indent2"><span class="green">&lt;p&gt;</span></p>
+              <p class="indent2">I am learning to code!</p>
+              <p class="indent2"><span class="green">&lt;/p&gt;</span></p>
+              <p class="indent"><span class="blue">&lt;/body&gt;</span></p>
+              <p><span class="purple">&lt;/html&gt;</span></p>
+            </div>
+
+            <div class="code-footer">
+              <span class="status-dot"></span>
+              Ready to build something amazing
+            </div>
+
+          </div>
+
+          <div class="floating-card">
+            <span>🚀</span>
+            <div>
+              <strong>Your journey starts here</strong>
+              <p>Learn. Practice. Build.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">ABOUT CODENEST</span>
+          <h2>Making Coding Accessible to Everyone</h2>
+          <p>
+            We believe everyone deserves the opportunity
+            to learn programming and build a future with technology.
+          </p>
+        </div>
+
+        <div class="features-grid">
+
+          <article class="feature-card">
+            <div class="feature-icon">🎓</div>
+            <h3>Beginner Friendly</h3>
+            <p>
+              Start with no programming experience.
+              We explain everything step by step.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">💻</div>
+            <h3>Practical Learning</h3>
+            <p>
+              Learn by writing code and creating
+              real websites and applications.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🤝</div>
+            <h3>Live Teaching</h3>
+            <p>
+              Join weekly live classes, ask questions
+              and learn directly from your instructor.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- COURSES SECTION -->
+    <section class="section courses-section" id="courses">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">START LEARNING</span>
+          <h2>Explore Our Free Courses</h2>
+          <p>
+            Build your web development skills
+            with our beginner-friendly courses.
+          </p>
+        </div>
+
+        <div class="courses-grid">
+
+          <article class="course-card">
+
+            <div class="course-icon html-icon">5</div>
+
+            <span class="course-level">BEGINNER</span>
+
+            <h3>HTML Fundamentals</h3>
+
+            <p>
+              Learn how to structure web pages using
+              headings, paragraphs, images, links and forms.
+            </p>
+
+            <div class="course-info">
+              <span>📚 12 Lessons</span>
+              <span>🟢 Free</span>
+            </div>
+
+            <a href="courses/html/index.html" class="course-link">
+              Start Learning →
+            </a>
+
+          </article>
+
+          <article class="course-card">
+
+            <div class="course-icon css-icon">3</div>
+
+            <span class="course-level">BEGINNER</span>
+
+            <h3>CSS Fundamentals</h3>
+
+            <p>
+              Learn how to style beautiful websites
+              with colors, layouts, Flexbox and Grid.
+            </p>
+
+            <div class="course-info">
+              <span>📚 Lessons coming soon</span>
+              <span>🟢 Free</span>
+            </div>
+
+            <a href="#contact" class="course-link">
+              Coming Soon
+            </a>
+
+          </article>
+
+          <article class="course-card">
+
+            <div class="course-icon js-icon">JS</div>
+
+            <span class="course-level">BEGINNER</span>
+
+            <h3>JavaScript Fundamentals</h3>
+
+            <p>
+              Learn programming basics and make
+              your websites interactive.
+            </p>
+
+            <div class="course-info">
+              <span>📚 Lessons coming soon</span>
+              <span>🟢 Free</span>
+            </div>
+
+            <a href="#contact" class="course-link">
+              Coming Soon
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LEARNING PROCESS -->
+    <section class="section learning-section">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">HOW IT WORKS</span>
+          <h2>Your Learning Journey</h2>
+          <p>
+            A simple and practical way to learn web development.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+
+          <div class="step">
+            <span class="step-number">01</span>
+            <h3>Choose a Course</h3>
+            <p>Select the course you want to learn.</p>
+          </div>
+
+          <div class="step">
+            <span class="step-number">02</span>
+            <h3>Watch Lessons</h3>
+            <p>Learn through recorded lessons and examples.</p>
+          </div>
+
+          <div class="step">
+            <span class="step-number">03</span>
+            <h3>Practice Coding</h3>
+            <p>Complete exercises and build projects.</p>
+          </div>
+
+          <div class="step">
+            <span class="step-number">04</span>
+            <h3>Join Live Classes</h3>
+            <p>Meet your instructor and ask questions.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LIVE CLASSES -->
+    <section class="section live-section" id="live-classes">
+
+      <div class="container live-grid">
+
+        <div>
+          <span class="eyebrow">LEARN TOGETHER</span>
+
+          <h2>Learn With Our Weekly Live Classes</h2>
+
+          <p>
+            Learning does not have to be a lonely journey.
+            Join a weekly online class, follow practical
+            demonstrations and get answers to your questions.
+          </p>
+
+          <ul class="live-list">
+            <li>✓ One live class every week</li>
+            <li>✓ Direct interaction with your instructor</li>
+            <li>✓ Practical coding demonstrations</li>
+            <li>✓ Questions and answers</li>
+          </ul>
+
+          <a href="#contact" class="btn btn-primary">
+            Learn About Live Classes →
+          </a>
+        </div>
+
+        <div class="live-card">
+          <div class="live-icon">📅</div>
+          <h3>Weekly Live Learning</h3>
+          <p>One session every week</p>
+
+          <div class="live-detail">
+            <span>Platform</span>
+            <strong>Google Meet</strong>
+          </div>
+
+          <div class="live-detail">
+            <span>Instructor</span>
+            <strong>CodeNest Academy</strong>
+          </div>
+
+          <div class="live-detail">
+            <span>Schedule</span>
+            <strong>To be announced</strong>
+          </div>
+
+          <span class="live-status">FREE FOR STUDENTS</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">LEARN BY BUILDING</span>
+          <h2>Build Real Projects</h2>
+          <p>
+            Put your knowledge into practice
+            with projects designed for beginners.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-preview project-one">
+              <span>HTML</span>
+              <h3>Personal Website</h3>
+            </div>
+            <div class="project-description">
+              <h3>My First Website</h3>
+              <p>Create your own personal webpage using HTML.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-preview project-two">
+              <span>CSS</span>
+              <h3>Modern Design</h3>
+            </div>
+            <div class="project-description">
+              <h3>Responsive Website</h3>
+              <p>Design a beautiful website for desktop and mobile.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-preview project-three">
+              <span>JAVASCRIPT</span>
+              <h3>Interactive App</h3>
+            </div>
+            <div class="project-description">
+              <h3>JavaScript Calculator</h3>
+              <p>Build an interactive calculator using JavaScript.</p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta-section" id="contact">
+
+      <div class="container cta-content">
+
+        <span class="eyebrow">YOUR FUTURE STARTS HERE</span>
+
+        <h2>Ready to Start Learning?</h2>
+
+        <p>
+          Join CodeNest Academy and take your first
+          step into web development.
+        </p>
+
+        <a href="courses/html/index.html" class="btn btn-primary">
+          Start Your Free HTML Course →
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container footer-grid">
+
+      <div>
+        <a href="#home" class="logo">
+          <span class="logo-icon">&lt;/&gt;</span>
+          CodeNest<span class="logo-accent">Academy</span>
+        </a>
+
+        <p>
+          Learn to code, build your skills
+          and create your future.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#live-classes">Live Classes</a>
+      </div>
+
+      <div>
+        <h3>Our Courses</h3>
+        <a href="courses/html/index.html">HTML</a>
+        <a href="#courses">CSS</a>
+        <a href="#courses">JavaScript</a>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>Online learning for everyone.</p>
+        <a href="#contact">Get in touch</a>
+      </div>
+
     </div>
-  </body>
+
+    <div class="footer-bottom">
+      <p>
+        © <span id="year"></span> CodeNest Academy.
+        All rights reserved.
+      </p>
+      <p>Learn. Build. Grow.</p>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
 </html>
