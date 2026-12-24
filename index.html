@@ -16,7 +16,6 @@
 
 <body>
 
-
   <!-- NAVIGATION -->
   <header class="header">
     <nav class="navbar container">
@@ -36,142 +35,138 @@
         <span></span>
       </button>
 
-     <ul class="nav-menu" id="navMenu">
-  <li><a href="#home" data-i18n="home">Home</a></li>
-  <li><a href="#about" data-i18n="about">About</a></li>
-  <li><a href="#courses" data-i18n="courses">Courses</a></li>
-  <li><a href="#live-classes" data-i18n="live">Live Classes</a></li>
-  <li><a href="#projects" data-i18n="projects">Projects</a></li>
-  <li><a href="#contact" class="nav-button" data-i18n="getStarted">Get Started</a></li>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" data-i18n="home">Home</a></li>
+        <li><a href="#about" data-i18n="about">About</a></li>
+        <li><a href="#courses" data-i18n="courses">Courses</a></li>
+        <li><a href="#live-classes" data-i18n="live">Live Classes</a></li>
+        <li><a href="#projects" data-i18n="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-button" data-i18n="getStarted">Get Started</a></li>
 
-  <li class="language-item">
-    <select id="languageSwitcher" aria-label="Choose language">
-      <option value="en">🇬🇧 English</option>
-      <option value="ti">🇪🇷 ትግርኛ</option>
-    </select>
-  </li>
-</ul>
+        <li class="language-item">
+          <select id="languageSwitcher" aria-label="Choose language">
+            <option value="en">🇬🇧 English</option>
+            <option value="ti">🇪🇷 ትግርኛ</option>
+          </select>
+        </li>
+      </ul>
 
     </nav>
   </header>
 
   <main>
 
-    
-<!-- HERO SECTION -->
-<section class="hero" id="home">
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
 
-  <div class="container hero-grid">
+        <div class="hero-content">
 
-    <div class="hero-content">
+          <span class="eyebrow">
+            <span class="status-dot"></span>
+            <span data-i18n="heroEyebrow">YOUR FREE ONLINE CODING ACADEMY</span>
+          </span>
 
-      <span class="eyebrow" data-i18n="heroEyebrow">
-        <span class="status-dot"></span>
-        YOUR FREE ONLINE CODING ACADEMY
-      </span>
+          <h1>
+            <span data-i18n="heroTitle">Start Your Coding</span>
+            <span data-i18n="heroTitle2">Journey Today.</span>
+          </h1>
 
-      <h1>
-        <span data-i18n="heroTitle">Start Your Coding</span>
-        <span data-i18n="heroTitle2">Journey Today.</span>
-      </h1>
+          <p class="hero-description" data-i18n="heroDescription">
+            Learn HTML, CSS and JavaScript from zero.
+            Build real projects, improve your skills and
+            discover the world of web development.
+          </p>
 
-      <p class="hero-description" data-i18n="heroDescription">
-        Learn HTML, CSS and JavaScript from zero.
-        Build real projects, improve your skills and
-        discover the world of web development.
-      </p>
+          <div class="hero-buttons">
+            <a href="#courses" class="btn btn-primary" data-i18n="heroButton1">
+              Explore Free Courses →
+            </a>
 
-      <div class="hero-buttons">
-        <a href="#courses" class="btn btn-primary" data-i18n="heroButton1">
-          Explore Free Courses →
-        </a>
-
-        <a href="#about" class="btn btn-outline" data-i18n="heroButton2">
-          Discover Our Academy
-        </a>
-      </div>
-
-      <div class="hero-stats">
-        <div>
-          <h3>100%</h3>
-          <p>Free learning</p>
-        </div>
-
-        <div>
-          <h3>3</h3>
-          <p>Beginner courses</p>
-        </div>
-
-        <div>
-          <h3>Weekly</h3>
-          <p>Live classes</p>
-        </div>
-      </div>
-
-    </div>
-
-    <div class="hero-visual">
-
-      <div class="code-window">
-
-        <div class="window-header">
-          <div class="window-dots">
-            <span></span>
-            <span></span>
-            <span></span>
+            <a href="#about" class="btn btn-outline" data-i18n="heroButton2">
+              Discover Our Academy
+            </a>
           </div>
-          <span>index.html</span>
+
+          <div class="hero-stats">
+            <div>
+              <h3>100%</h3>
+              <p data-i18n="statFree">Free learning</p>
+            </div>
+
+            <div>
+              <h3>3</h3>
+              <p data-i18n="statCourses">Beginner courses</p>
+            </div>
+
+            <div>
+              <h3 data-i18n="statWeekly">Weekly</h3>
+              <p data-i18n="statLive">Live classes</p>
+            </div>
+          </div>
+
         </div>
 
-        <div class="code-content">
-          <p><span class="purple">&lt;!DOCTYPE html&gt;</span></p>
-          <p><span class="purple">&lt;html&gt;</span></p>
-          <p class="indent"><span class="blue">&lt;head&gt;</span></p>
-          <p class="indent2"><span class="green">&lt;title&gt;</span></p>
-          <p class="indent2">My First Website</p>
-          <p class="indent2"><span class="green">&lt;/title&gt;</span></p>
-          <p class="indent"><span class="blue">&lt;/head&gt;</span></p>
-          <p class="indent"><span class="blue">&lt;body&gt;</span></p>
-          <p class="indent2"><span class="orange">&lt;h1&gt;</span></p>
-          <p class="indent2">Hello, World!</p>
-          <p class="indent2"><span class="orange">&lt;/h1&gt;</span></p>
-          <p class="indent2"><span class="green">&lt;p&gt;</span></p>
-          <p class="indent2">I am learning to code!</p>
-          <p class="indent2"><span class="green">&lt;/p&gt;</span></p>
-          <p class="indent"><span class="blue">&lt;/body&gt;</span></p>
-          <p><span class="purple">&lt;/html&gt;</span></p>
-        </div>
+        <div class="hero-visual">
 
-        <div class="code-footer">
-          <span class="status-dot"></span>
-          Ready to build something amazing
+          <div class="code-window">
+
+            <div class="window-header">
+              <div class="window-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span>index.html</span>
+            </div>
+
+            <div class="code-content">
+              <p><span class="purple">&lt;!DOCTYPE html&gt;</span></p>
+              <p><span class="purple">&lt;html&gt;</span></p>
+              <p class="indent"><span class="blue">&lt;head&gt;</span></p>
+              <p class="indent2"><span class="green">&lt;title&gt;</span></p>
+              <p class="indent2">My First Website</p>
+              <p class="indent2"><span class="green">&lt;/title&gt;</span></p>
+              <p class="indent"><span class="blue">&lt;/head&gt;</span></p>
+              <p class="indent"><span class="blue">&lt;body&gt;</span></p>
+              <p class="indent2"><span class="orange">&lt;h1&gt;</span></p>
+              <p class="indent2">Hello, World!</p>
+              <p class="indent2"><span class="orange">&lt;/h1&gt;</span></p>
+              <p class="indent2"><span class="green">&lt;p&gt;</span></p>
+              <p class="indent2">I am learning to code!</p>
+              <p class="indent2"><span class="green">&lt;/p&gt;</span></p>
+              <p class="indent"><span class="blue">&lt;/body&gt;</span></p>
+              <p><span class="purple">&lt;/html&gt;</span></p>
+            </div>
+
+            <div class="code-footer">
+              <span class="status-dot"></span>
+              <span data-i18n="codeFooter">Ready to build something amazing</span>
+            </div>
+
+          </div>
+
+          <div class="floating-card">
+            <span>🚀</span>
+            <div>
+              <strong data-i18n="floatingTitle">Your journey starts here</strong>
+              <p data-i18n="floatingText">Learn. Practice. Build.</p>
+            </div>
+          </div>
+
         </div>
 
       </div>
-
-      <div class="floating-card">
-        <span>🚀</span>
-        <div>
-          <strong>Your journey starts here</strong>
-          <p>Learn. Practice. Build.</p>
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
+    </section>
 
     <!-- ABOUT SECTION -->
     <section class="section about-section" id="about">
-
       <div class="container">
 
         <div class="section-heading">
-          <span class="eyebrow">ABOUT CODENEST</span>
-          <h2>Making Coding Accessible to Everyone</h2>
-          <p>
+          <span class="eyebrow" data-i18n="aboutEyebrow">ABOUT CODENEST</span>
+          <h2 data-i18n="aboutTitle">Making Coding Accessible to Everyone</h2>
+          <p data-i18n="aboutDescription">
             We believe everyone deserves the opportunity
             to learn programming and build a future with technology.
           </p>
@@ -181,8 +176,8 @@
 
           <article class="feature-card">
             <div class="feature-icon">🎓</div>
-            <h3>Beginner Friendly</h3>
-            <p>
+            <h3 data-i18n="featureBeginnerTitle">Beginner Friendly</h3>
+            <p data-i18n="featureBeginnerText">
               Start with no programming experience.
               We explain everything step by step.
             </p>
@@ -190,8 +185,8 @@
 
           <article class="feature-card">
             <div class="feature-icon">💻</div>
-            <h3>Practical Learning</h3>
-            <p>
+            <h3 data-i18n="featurePracticalTitle">Practical Learning</h3>
+            <p data-i18n="featurePracticalText">
               Learn by writing code and creating
               real websites and applications.
             </p>
@@ -199,27 +194,25 @@
 
           <article class="feature-card">
             <div class="feature-icon">🤝</div>
-            <h3>Live Teaching</h3>
-            <p>
+            <h3 data-i18n="featureLiveTitle">Live Teaching</h3>
+            <p data-i18n="featureLiveText">
               Join weekly live classes, ask questions
               and learn directly from your instructor.
             </p>
           </article>
 
         </div>
-
       </div>
     </section>
 
     <!-- COURSES SECTION -->
     <section class="section courses-section" id="courses">
-
       <div class="container">
 
         <div class="section-heading">
-          <span class="eyebrow">START LEARNING</span>
-          <h2>Explore Our Free Courses</h2>
-          <p>
+          <span class="eyebrow" data-i18n="coursesEyebrow">START LEARNING</span>
+          <h2 data-i18n="coursesTitle">Explore Our Free Courses</h2>
+          <p data-i18n="coursesDescription">
             Build your web development skills
             with our beginner-friendly courses.
           </p>
@@ -228,91 +221,74 @@
         <div class="courses-grid">
 
           <article class="course-card">
-
             <div class="course-icon html-icon">5</div>
-
-            <span class="course-level">BEGINNER</span>
-
+            <span class="course-level" data-i18n="beginner">BEGINNER</span>
             <h3>HTML Fundamentals</h3>
-
-            <p>
+            <p data-i18n="htmlDescription">
               Learn how to structure web pages using
               headings, paragraphs, images, links and forms.
             </p>
 
             <div class="course-info">
-              <span>📚 12 Lessons</span>
-              <span>🟢 Free</span>
+              <span data-i18n="htmlLessons">📚 12 Lessons</span>
+              <span data-i18n="free">🟢 Free</span>
             </div>
 
-            <a href="courses/html/index.html" class="course-link">
+            <a href="courses/html/index.html" class="course-link" data-i18n="startLearning">
               Start Learning →
             </a>
-
           </article>
 
           <article class="course-card">
-
             <div class="course-icon css-icon">3</div>
-
-            <span class="course-level">BEGINNER</span>
-
+            <span class="course-level" data-i18n="beginner">BEGINNER</span>
             <h3>CSS Fundamentals</h3>
-
-            <p>
+            <p data-i18n="cssDescription">
               Learn how to style beautiful websites
               with colors, layouts, Flexbox and Grid.
             </p>
 
             <div class="course-info">
-              <span>📚 Lessons coming soon</span>
-              <span>🟢 Free</span>
+              <span data-i18n="lessonsComing">📚 Lessons coming soon</span>
+              <span data-i18n="free">🟢 Free</span>
             </div>
 
-            <a href="#contact" class="course-link">
+            <a href="#contact" class="course-link" data-i18n="comingSoon">
               Coming Soon
             </a>
-
           </article>
 
           <article class="course-card">
-
             <div class="course-icon js-icon">JS</div>
-
-            <span class="course-level">BEGINNER</span>
-
+            <span class="course-level" data-i18n="beginner">BEGINNER</span>
             <h3>JavaScript Fundamentals</h3>
-
-            <p>
+            <p data-i18n="jsDescription">
               Learn programming basics and make
               your websites interactive.
             </p>
 
             <div class="course-info">
-              <span>📚 Lessons coming soon</span>
-              <span>🟢 Free</span>
+              <span data-i18n="lessonsComing">📚 Lessons coming soon</span>
+              <span data-i18n="free">🟢 Free</span>
             </div>
 
-            <a href="#contact" class="course-link">
+            <a href="#contact" class="course-link" data-i18n="comingSoon">
               Coming Soon
             </a>
-
           </article>
 
         </div>
-
       </div>
     </section>
 
     <!-- LEARNING PROCESS -->
     <section class="section learning-section">
-
       <div class="container">
 
         <div class="section-heading">
-          <span class="eyebrow">HOW IT WORKS</span>
-          <h2>Your Learning Journey</h2>
-          <p>
+          <span class="eyebrow" data-i18n="processEyebrow">HOW IT WORKS</span>
+          <h2 data-i18n="processTitle">Your Learning Journey</h2>
+          <p data-i18n="processDescription">
             A simple and practical way to learn web development.
           </p>
         </div>
@@ -321,82 +297,80 @@
 
           <div class="step">
             <span class="step-number">01</span>
-            <h3>Choose a Course</h3>
-            <p>Select the course you want to learn.</p>
+            <h3 data-i18n="step1Title">Choose a Course</h3>
+            <p data-i18n="step1Text">Select the course you want to learn.</p>
           </div>
 
           <div class="step">
             <span class="step-number">02</span>
-            <h3>Watch Lessons</h3>
-            <p>Learn through recorded lessons and examples.</p>
+            <h3 data-i18n="step2Title">Watch Lessons</h3>
+            <p data-i18n="step2Text">Learn through recorded lessons and examples.</p>
           </div>
 
           <div class="step">
             <span class="step-number">03</span>
-            <h3>Practice Coding</h3>
-            <p>Complete exercises and build projects.</p>
+            <h3 data-i18n="step3Title">Practice Coding</h3>
+            <p data-i18n="step3Text">Complete exercises and build projects.</p>
           </div>
 
           <div class="step">
             <span class="step-number">04</span>
-            <h3>Join Live Classes</h3>
-            <p>Meet your instructor and ask questions.</p>
+            <h3 data-i18n="step4Title">Join Live Classes</h3>
+            <p data-i18n="step4Text">Meet your instructor and ask questions.</p>
           </div>
 
         </div>
-
       </div>
     </section>
 
     <!-- LIVE CLASSES -->
     <section class="section live-section" id="live-classes">
-
       <div class="container live-grid">
 
         <div>
-          <span class="eyebrow">LEARN TOGETHER</span>
+          <span class="eyebrow" data-i18n="liveEyebrow">LEARN TOGETHER</span>
 
-          <h2>Learn With Our Weekly Live Classes</h2>
+          <h2 data-i18n="liveTitle">Learn With Our Weekly Live Classes</h2>
 
-          <p>
+          <p data-i18n="liveDescription">
             Learning does not have to be a lonely journey.
             Join a weekly online class, follow practical
             demonstrations and get answers to your questions.
           </p>
 
           <ul class="live-list">
-            <li>✓ One live class every week</li>
-            <li>✓ Direct interaction with your instructor</li>
-            <li>✓ Practical coding demonstrations</li>
-            <li>✓ Questions and answers</li>
+            <li data-i18n="livePoint1">✓ One live class every week</li>
+            <li data-i18n="livePoint2">✓ Direct interaction with your instructor</li>
+            <li data-i18n="livePoint3">✓ Practical coding demonstrations</li>
+            <li data-i18n="livePoint4">✓ Questions and answers</li>
           </ul>
 
-          <a href="#contact" class="btn btn-primary">
+          <a href="#contact" class="btn btn-primary" data-i18n="liveButton">
             Learn About Live Classes →
           </a>
         </div>
 
         <div class="live-card">
           <div class="live-icon">📅</div>
-          <h3>Weekly Live Learning</h3>
-          <p>One session every week</p>
+          <h3 data-i18n="liveCardTitle">Weekly Live Learning</h3>
+          <p data-i18n="liveCardText">One session every week</p>
 
           <div class="live-detail">
-            <span>Platform</span>
+            <span data-i18n="platform">Platform</span>
             <strong>Google Meet</strong>
           </div>
 
           <div class="live-detail">
-            <span>Instructor</span>
+            <span data-i18n="instructor">Instructor</span>
             <strong>CodeNest Academy</strong>
           </div>
 
           <div class="live-detail">
-            <span>Schedule</span>
-            <strong>To be announced</strong>
+            <span data-i18n="schedule">Schedule</span>
+            <strong data-i18n="scheduleTBA">To be announced</strong>
           </div>
 
-          <span class="live-status">FREE FOR STUDENTS</span>
+          <span class="live-status" data-i18n="freeStudents">FREE FOR STUDENTS</span>
         </div>
 
       </div>
@@ -404,13 +378,12 @@
 
     <!-- PROJECTS -->
     <section class="section projects-section" id="projects">
-
       <div class="container">
 
         <div class="section-heading">
-          <span class="eyebrow">LEARN BY BUILDING</span>
-          <h2>Build Real Projects</h2>
-          <p>
+          <span class="eyebrow" data-i18n="projectsEyebrow">LEARN BY BUILDING</span>
+          <h2 data-i18n="projectsTitle">Build Real Projects</h2>
+          <p data-i18n="projectsDescription">
             Put your knowledge into practice
             with projects designed for beginners.
           </p>
@@ -421,56 +394,54 @@
           <article class="project-card">
             <div class="project-preview project-one">
               <span>HTML</span>
-              <h3>Personal Website</h3>
+              <h3 data-i18n="projectPreview1">Personal Website</h3>
             </div>
             <div class="project-description">
-              <h3>My First Website</h3>
-              <p>Create your own personal webpage using HTML.</p>
+              <h3 data-i18n="project1Title">My First Website</h3>
+              <p data-i18n="project1Text">Create your own personal webpage using HTML.</p>
             </div>
           </article>
 
           <article class="project-card">
             <div class="project-preview project-two">
               <span>CSS</span>
-              <h3>Modern Design</h3>
+              <h3 data-i18n="projectPreview2">Modern Design</h3>
             </div>
             <div class="project-description">
-              <h3>Responsive Website</h3>
-              <p>Design a beautiful website for desktop and mobile.</p>
+              <h3 data-i18n="project2Title">Responsive Website</h3>
+              <p data-i18n="project2Text">Design a beautiful website for desktop and mobile.</p>
             </div>
           </article>
 
           <article class="project-card">
             <div class="project-preview project-three">
               <span>JAVASCRIPT</span>
-              <h3>Interactive App</h3>
+              <h3 data-i18n="projectPreview3">Interactive App</h3>
             </div>
             <div class="project-description">
-              <h3>JavaScript Calculator</h3>
-              <p>Build an interactive calculator using JavaScript.</p>
+              <h3 data-i18n="project3Title">JavaScript Calculator</h3>
+              <p data-i18n="project3Text">Build an interactive calculator using JavaScript.</p>
             </div>
           </article>
 
         </div>
-
       </div>
     </section>
 
     <!-- CALL TO ACTION -->
     <section class="cta-section" id="contact">
-
       <div class="container cta-content">
 
-        <span class="eyebrow">YOUR FUTURE STARTS HERE</span>
+        <span class="eyebrow" data-i18n="ctaEyebrow">YOUR FUTURE STARTS HERE</span>
 
-        <h2>Ready to Start Learning?</h2>
+        <h2 data-i18n="ctaTitle">Ready to Start Learning?</h2>
 
-        <p>
+        <p data-i18n="ctaDescription">
           Join CodeNest Academy and take your first
           step into web development.
         </p>
 
-        <a href="courses/html/index.html" class="btn btn-primary">
+        <a href="courses/html/index.html" class="btn btn-primary" data-i18n="ctaButton">
           Start Your Free HTML Course →
         </a>
 
@@ -481,7 +452,6 @@
 
   <!-- FOOTER -->
   <footer class="footer">
-
     <div class="container footer-grid">
 
       <div>
@@ -490,31 +460,31 @@
           CodeNest<span class="logo-accent">Academy</span>
         </a>
 
-        <p>
+        <p data-i18n="footerDescription">
           Learn to code, build your skills
           and create your future.
         </p>
       </div>
 
       <div>
-        <h3>Quick Links</h3>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#courses">Courses</a>
-        <a href="#live-classes">Live Classes</a>
+        <h3 data-i18n="quickLinks">Quick Links</h3>
+        <a href="#home" data-i18n="home">Home</a>
+        <a href="#about" data-i18n="about">About</a>
+        <a href="#courses" data-i18n="courses">Courses</a>
+        <a href="#live-classes" data-i18n="live">Live Classes</a>
       </div>
 
       <div>
-        <h3>Our Courses</h3>
+        <h3 data-i18n="ourCourses">Our Courses</h3>
         <a href="courses/html/index.html">HTML</a>
         <a href="#courses">CSS</a>
         <a href="#courses">JavaScript</a>
       </div>
 
       <div>
-        <h3>Contact</h3>
-        <p>Online learning for everyone.</p>
-        <a href="#contact">Get in touch</a>
+        <h3 data-i18n="contactHeading">Contact</h3>
+        <p data-i18n="contactDescription">Online learning for everyone.</p>
+        <a href="#contact" data-i18n="contactLink">Get in touch</a>
       </div>
 
     </div>
@@ -522,11 +492,10 @@
     <div class="footer-bottom">
       <p>
         © <span id="year"></span> CodeNest Academy.
-        All rights reserved.
+        <span data-i18n="copyright">All rights reserved.</span>
       </p>
-      <p>Learn. Build. Grow.</p>
+      <p data-i18n="footerSlogan">Learn. Build. Grow.</p>
     </div>
-
   </footer>
 
   <script src="script.js"></script>

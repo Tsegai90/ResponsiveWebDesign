@@ -86,6 +86,7 @@
       text-decoration: none;
       border: none;
       cursor: pointer;
+      margin: 3px;
     }
 
     .button:hover {
@@ -144,10 +145,9 @@
     Learn HTML from zero and build your first website.
   </p>
 
-  <!-- LESSONS REMAIN IN ENGLISH -->
-
+  <!-- LESSON 1 -->
   <section class="lesson">
-    <h2>Lesson 1: What is HTML?</h2>
+    <h2 data-i18n="lesson1Title">Lesson 1: What is HTML?</h2>
 
     <p>
       HTML stands for HyperText Markup Language.
@@ -160,8 +160,9 @@
     </p>
   </section>
 
+  <!-- LESSON 2 -->
   <section class="lesson">
-    <h2>Lesson 2: Your First HTML Document</h2>
+    <h2 data-i18n="lesson2Title">Lesson 2: Your First HTML Document</h2>
 
     <p>Every basic HTML page starts with this structure:</p>
 
@@ -181,8 +182,9 @@
     </p>
   </section>
 
+  <!-- LESSON 3 -->
   <section class="lesson">
-    <h2>Lesson 3: HTML Headings</h2>
+    <h2 data-i18n="lesson3Title">Lesson 3: HTML Headings</h2>
 
     <p>
       HTML provides six heading levels, from h1 to h6.
@@ -193,8 +195,9 @@
 &lt;h3&gt;Third Heading&lt;/h3&gt;</code></pre>
   </section>
 
+  <!-- LESSON 4 -->
   <section class="lesson">
-    <h2>Lesson 4: Paragraphs</h2>
+    <h2 data-i18n="lesson4Title">Lesson 4: Paragraphs</h2>
 
     <p>Use the p tag to create paragraphs.</p>
 
@@ -203,12 +206,17 @@
 &lt;/p&gt;</code></pre>
   </section>
 
+  <!-- PRACTICE EXERCISE -->
   <section class="lesson">
-    <h2>Practice Exercise</h2>
+    <h2 data-i18n="practiceTitle">Practice Exercise</h2>
 
-    <p>Try answering this question:</p>
+    <p data-i18n="practiceInstruction">Try answering this question:</p>
 
-    <p><strong>Which HTML tag creates the largest heading?</strong></p>
+    <p>
+      <strong data-i18n="practiceQuestion">
+        Which HTML tag creates the largest heading?
+      </strong>
+    </p>
 
     <button class="button" onclick="checkAnswer('h1')">h1</button>
     <button class="button" onclick="checkAnswer('p')">p</button>
@@ -217,10 +225,11 @@
     <p id="result" aria-live="polite"></p>
   </section>
 
+  <!-- CONGRATULATIONS -->
   <section class="lesson">
-    <h2>Congratulations!</h2>
+    <h2 data-i18n="congratulationsTitle">Congratulations!</h2>
 
-    <p>
+    <p data-i18n="congratulationsText">
       You have started learning HTML.
       Keep practicing and continue building your skills.
     </p>
@@ -232,8 +241,10 @@
 
 </main>
 
-<footer data-i18n="footer">
-  &copy; 2026 CodeNest Academy. Learn. Build. Grow.
+<footer>
+  <span data-i18n="footer">
+    © 2026 CodeNest Academy. Learn. Build. Grow.
+  </span>
 </footer>
 
 <script>
@@ -241,6 +252,22 @@
     en: {
       courseLabel: "FREE BEGINNER COURSE",
       introduction: "Welcome to your first coding course! Learn HTML from zero and build your first website.",
+
+      lesson1Title: "Lesson 1: What is HTML?",
+      lesson2Title: "Lesson 2: Your First HTML Document",
+      lesson3Title: "Lesson 3: HTML Headings",
+      lesson4Title: "Lesson 4: Paragraphs",
+
+      practiceTitle: "Practice Exercise",
+      practiceInstruction: "Try answering this question:",
+      practiceQuestion: "Which HTML tag creates the largest heading?",
+
+      correctAnswer: "Correct! h1 is the largest heading.",
+      wrongAnswer: "Not quite. Try again!",
+
+      congratulationsTitle: "Congratulations!",
+      congratulationsText: "You have started learning HTML. Keep practicing and continue building your skills.",
+
       backButton: "Back to Academy",
       footer: "© 2026 CodeNest Academy. Learn. Build. Grow."
     },
@@ -248,45 +275,79 @@
     ti: {
       courseLabel: "ናጻ ናይ ጀመርቲ ኮርስ",
       introduction: "ናብ ቀዳማይ ኮርስ ኮዲንግካ ብደሓን መጻእካ! HTML ካብ መሰረቱ ተማሃር፣ ቀዳማይ ዌብሳይትካ ድማ ስራሕ።",
+
+      lesson1Title: "ትምህርቲ 1፦ HTML እንታይ እዩ?",
+      lesson2Title: "ትምህርቲ 2፦ ቀዳማይ HTML ዶክመንትካ",
+      lesson3Title: "ትምህርቲ 3፦ HTML ርእስታት",
+      lesson4Title: "ትምህርቲ 4፦ ሕጡበ ጽሑፋት",
+
+      practiceTitle: "ናይ ልምምድ ስራሕ",
+      practiceInstruction: "ነዚ ሕቶ ክትምልስ ፈትን፦",
+      practiceQuestion: "ኣየናይ HTML tag እዩ ዝዓበየ ርእሲ ዝፈጥር?",
+
+      correctAnswer: "ቅኑዕ! h1 እቲ ዝዓበየ ርእሲ እዩ።",
+      wrongAnswer: "ጌና ኣይተሳኻዕካን። እንደገና ፈትን!",
+
+      congratulationsTitle: "እንቋዕ ሓጎሰካ!",
+      congratulationsText: "HTML ምምሃር ጀሚርካ ኣለኻ። ቀጻሊ ተለማመድን ክእለትካ ኣማዕብልን።",
+
       backButton: "ናብ ኣካዳሚ ተመለስ",
-      footer: "© 2026 CodeNest Academy. ተማሃር። ስራሕ። ዓብይ።"
+      footer: "© 2026 CodeNest Academy. ተማሃር። ስራሕ። ዕበ።"
     }
   };
 
   const languageSwitcher =
     document.getElementById("languageSwitcher");
 
+  let currentLanguage = "en";
+
   function changeLanguage(language) {
     if (!translations[language]) return;
 
+    currentLanguage = language;
     document.documentElement.lang = language;
 
     document.querySelectorAll("[data-i18n]").forEach(element => {
       const key = element.dataset.i18n;
-      element.textContent = translations[language][key];
+      const translatedText = translations[language][key];
+
+      if (translatedText !== undefined) {
+        element.textContent = translatedText;
+      }
     });
+
+    document.getElementById("result").textContent = "";
 
     localStorage.setItem("codenest-language", language);
   }
 
+  // Restore saved language
   const savedLanguage =
     localStorage.getItem("codenest-language") || "en";
 
-  languageSwitcher.value = savedLanguage;
-  changeLanguage(savedLanguage);
+  languageSwitcher.value = translations[savedLanguage]
+    ? savedLanguage
+    : "en";
+
+  changeLanguage(languageSwitcher.value);
 
   languageSwitcher.addEventListener("change", function () {
     changeLanguage(this.value);
   });
 
+  // Practice exercise answer
   function checkAnswer(answer) {
     const result = document.getElementById("result");
 
     if (answer === "h1") {
-      result.textContent = "Correct! h1 is the largest heading.";
+      result.textContent =
+        translations[currentLanguage].correctAnswer;
+
       result.style.color = "#4ade80";
     } else {
-      result.textContent = "Not quite. Try again!";
+      result.textContent =
+        translations[currentLanguage].wrongAnswer;
+
       result.style.color = "#fb923c";
     }
   }
