@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -46,11 +47,6 @@
       cursor: pointer;
     }
 
-    #languageSwitcher option {
-      background: #17233d;
-      color: #f8fafc;
-    }
-
     .container {
       max-width: 850px;
       margin: 50px auto;
@@ -93,8 +89,33 @@
       background: #7040d6;
     }
 
+    .button:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
     .note {
       color: #a7b1c5;
+    }
+
+    .question {
+      border-top: 1px solid #293750;
+      padding: 18px 0;
+    }
+
+    .question p {
+      font-weight: bold;
+    }
+
+    .feedback {
+      min-height: 24px;
+      font-weight: bold;
+    }
+
+    #practiceScore {
+      color: #86efac;
+      font-size: 20px;
+      font-weight: bold;
     }
 
     footer {
@@ -134,20 +155,18 @@
 
 <main class="container">
 
-  <p style="color:#a78bfa;" data-i18n="courseLabel">
-    FREE BEGINNER COURSE
-  </p>
+  <p style="color:#a78bfa;">FREE BEGINNER COURSE</p>
 
   <h1>HTML Fundamentals</h1>
 
-  <p class="note" data-i18n="introduction">
+  <p class="note">
     Welcome to your first coding course!
     Learn HTML from zero and build your first website.
   </p>
 
   <!-- LESSON 1 -->
   <section class="lesson">
-    <h2 data-i18n="lesson1Title">Lesson 1: What is HTML?</h2>
+    <h2>Lesson 1: What is HTML?</h2>
 
     <p>
       HTML stands for HyperText Markup Language.
@@ -162,7 +181,7 @@
 
   <!-- LESSON 2 -->
   <section class="lesson">
-    <h2 data-i18n="lesson2Title">Lesson 2: Your First HTML Document</h2>
+    <h2>Lesson 2: Your First HTML Document</h2>
 
     <p>Every basic HTML page starts with this structure:</p>
 
@@ -184,10 +203,11 @@
 
   <!-- LESSON 3 -->
   <section class="lesson">
-    <h2 data-i18n="lesson3Title">Lesson 3: HTML Headings</h2>
+    <h2>Lesson 3: HTML Headings</h2>
 
     <p>
       HTML provides six heading levels, from h1 to h6.
+      The h1 element is the highest-level heading.
     </p>
 
     <pre><code>&lt;h1&gt;Main Heading&lt;/h1&gt;
@@ -197,7 +217,7 @@
 
   <!-- LESSON 4 -->
   <section class="lesson">
-    <h2 data-i18n="lesson4Title">Lesson 4: Paragraphs</h2>
+    <h2>Lesson 4: Paragraphs</h2>
 
     <p>Use the p tag to create paragraphs.</p>
 
@@ -205,9 +225,10 @@
   Welcome to CodeNest Academy.
 &lt;/p&gt;</code></pre>
   </section>
-    <!-- LESSON 5 -->
+
+  <!-- LESSON 5 -->
   <section class="lesson">
-    <h2 data-i18n="lesson5Title">Lesson 5: HTML Links</h2>
+    <h2>Lesson 5: HTML Links</h2>
 
     <p>
       Links allow visitors to move from one page to another.
@@ -221,11 +242,12 @@
 
   <!-- LESSON 6 -->
   <section class="lesson">
-    <h2 data-i18n="lesson6Title">Lesson 6: HTML Images</h2>
+    <h2>Lesson 6: HTML Images</h2>
 
     <p>
       Use the img tag to display images on a web page.
       The src attribute specifies the image location.
+      The alt attribute describes the image.
     </p>
 
     <pre><code>&lt;img src="photo.jpg" alt="My photo"&gt;</code></pre>
@@ -233,10 +255,11 @@
 
   <!-- LESSON 7 -->
   <section class="lesson">
-    <h2 data-i18n="lesson7Title">Lesson 7: HTML Lists</h2>
+    <h2>Lesson 7: HTML Lists</h2>
 
     <p>
       HTML supports ordered lists and unordered lists.
+      Use ol for numbered lists and ul for bullet lists.
     </p>
 
     <pre><code>&lt;ul&gt;
@@ -248,7 +271,7 @@
 
   <!-- LESSON 8 -->
   <section class="lesson">
-    <h2 data-i18n="lesson8Title">Lesson 8: HTML Tables</h2>
+    <h2>Lesson 8: HTML Tables</h2>
 
     <p>
       Tables organize information into rows and columns.
@@ -268,10 +291,11 @@
 
   <!-- LESSON 9 -->
   <section class="lesson">
-    <h2 data-i18n="lesson9Title">Lesson 9: HTML Forms</h2>
+    <h2>Lesson 9: HTML Forms</h2>
 
     <p>
       Forms collect information from visitors.
+      They can contain text fields, buttons and other inputs.
     </p>
 
     <pre><code>&lt;form&gt;
@@ -283,7 +307,7 @@
 
   <!-- LESSON 10 -->
   <section class="lesson">
-    <h2 data-i18n="lesson10Title">Lesson 10: HTML Buttons</h2>
+    <h2>Lesson 10: HTML Buttons</h2>
 
     <p>
       Buttons allow visitors to perform actions on a web page.
@@ -296,7 +320,7 @@
 
   <!-- LESSON 11 -->
   <section class="lesson">
-    <h2 data-i18n="lesson11Title">Lesson 11: Semantic HTML</h2>
+    <h2>Lesson 11: Semantic HTML</h2>
 
     <p>
       Semantic HTML elements describe the meaning of different
@@ -313,7 +337,7 @@
 
   <!-- LESSON 12 -->
   <section class="lesson">
-    <h2 data-i18n="lesson12Title">Lesson 12: Build Your First Website</h2>
+    <h2>Lesson 12: Build Your First Website</h2>
 
     <p>
       Now combine what you have learned to create a simple
@@ -340,17 +364,11 @@
     </p>
   </section>
 
-  <!-- PRACTICE EXERCISE -->
+  <!-- ORIGINAL PRACTICE EXERCISE -->
   <section class="lesson">
-    <h2 data-i18n="practiceTitle">Practice Exercise</h2>
+    <h2>Practice Exercise 1</h2>
 
-    <p data-i18n="practiceInstruction">Try answering this question:</p>
-
-    <p>
-      <strong data-i18n="practiceQuestion">
-        Which HTML tag creates the largest heading?
-      </strong>
-    </p>
+    <p>Which HTML tag creates the largest heading?</p>
 
     <button class="button" onclick="checkAnswer('h1')">h1</button>
     <button class="button" onclick="checkAnswer('p')">p</button>
@@ -359,16 +377,114 @@
     <p id="result" aria-live="polite"></p>
   </section>
 
+  <!-- EXTRA PRACTICE QUESTIONS -->
+  <section class="lesson">
+    <h2>HTML Practice Quiz</h2>
+
+    <p>
+      Test what you have learned.
+      Answer all 10 questions and check your score.
+    </p>
+
+    <div class="question" data-answer="b">
+      <p>1. What does HTML stand for?</p>
+      <button class="button" onclick="checkPractice(this, 'a')">a) Hyper Trainer Marking Language</button>
+      <button class="button" onclick="checkPractice(this, 'b')">b) HyperText Markup Language</button>
+      <button class="button" onclick="checkPractice(this, 'c')">c) High Text Machine Language</button>
+      <p class="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="question" data-answer="a">
+      <p>2. Which tag creates a paragraph?</p>
+      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;p&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;h1&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;img&gt;</button>
+      <p class="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="question" data-answer="c">
+      <p>3. Which tag creates a link?</p>
+      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;link&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;p&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;a&gt;</button>
+      <p class="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="question" data-answer="b">
+      <p>4. Which tag displays an image?</p>
+      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;picturetext&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;img&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;image&gt;</button>
+      <p class="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="question" data-answer="a">
+      <p>5. Which tag creates an unordered list?</p>
+      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;ul&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;ol&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;li&gt;</button>
+      <p class="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="question" data-answer="c">
+      <p>6. Which tag creates a table row?</p>
+      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;td&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;th&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;tr&gt;</button>
+      <p class="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="question" data-answer="b">
+      <p>7. Which tag creates a text input?</p>
+      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;text&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;input&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;formtext&gt;</button>
+      <p class="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="question" data-answer="a">
+      <p>8. Which tag creates a button?</p>
+      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;button&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;click&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;btntext&gt;</button>
+      <p class="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="question" data-answer="c">
+      <p>9. Which tag represents the main content of a page?</p>
+      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;footer&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;aside&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;main&gt;</button>
+      <p class="feedback" aria-live="polite"></p>
+    </div>
+
+    <div class="question" data-answer="b">
+      <p>10. Which declaration identifies an HTML5 document?</p>
+      <button class="button" onclick="checkPractice(this, 'a')">a) &lt;html5&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'b')">b) &lt;!DOCTYPE html&gt;</button>
+      <button class="button" onclick="checkPractice(this, 'c')">c) &lt;document&gt;</button>
+      <p class="feedback" aria-live="polite"></p>
+    </div>
+
+    <p id="practiceScore" aria-live="polite">
+      Score: 0 / 10
+    </p>
+
+    <button class="button" onclick="resetPractice()">
+      Try Again
+    </button>
+  </section>
+
   <!-- CONGRATULATIONS -->
   <section class="lesson">
-    <h2 data-i18n="congratulationsTitle">Congratulations!</h2>
+    <h2>Congratulations!</h2>
 
-    <p data-i18n="congratulationsText">
-      You have started learning HTML.
+    <p>
+      You have completed the HTML Fundamentals lessons.
       Keep practicing and continue building your skills.
     </p>
 
-    <a class="button" href="../../index.html" data-i18n="backButton">
+    <a class="button" href="../../index.html">
       Back to Academy
     </a>
   </section>
@@ -376,92 +492,29 @@
 </main>
 
 <footer>
-  <span data-i18n="footer">
-    © 2026 CodeNest Academy. Learn. Build. Grow.
-  </span>
+  © 2026 CodeNest Academy. Learn. Build. Grow.
 </footer>
 
 <script>
-  const translations = {
-    en: {
-      courseLabel: "FREE BEGINNER COURSE",
-      introduction: "Welcome to your first coding course! Learn HTML from zero and build your first website.",
-
-      lesson1Title: "Lesson 1: What is HTML?",
-      lesson2Title: "Lesson 2: Your First HTML Document",
-      lesson3Title: "Lesson 3: HTML Headings",
-      lesson4Title: "Lesson 4: Paragraphs",
-
-      practiceTitle: "Practice Exercise",
-      practiceInstruction: "Try answering this question:",
-      practiceQuestion: "Which HTML tag creates the largest heading?",
-
-      correctAnswer: "Correct! h1 is the largest heading.",
-      wrongAnswer: "Not quite. Try again!",
-
-      congratulationsTitle: "Congratulations!",
-      congratulationsText: "You have started learning HTML. Keep practicing and continue building your skills.",
-
-      backButton: "Back to Academy",
-      footer: "© 2026 CodeNest Academy. Learn. Build. Grow."
-    },
-
-    ti: {
-      courseLabel: "ናጻ ናይ ጀመርቲ ኮርስ",
-      introduction: "ናብ ቀዳማይ ኮርስ ኮዲንግካ ብደሓን መጻእካ! HTML ካብ መሰረቱ ተማሃር፣ ቀዳማይ ዌብሳይትካ ድማ ስራሕ።",
-
-      lesson1Title: "ትምህርቲ 1፦ HTML እንታይ እዩ?",
-      lesson2Title: "ትምህርቲ 2፦ ቀዳማይ HTML ዶክመንትካ",
-      lesson3Title: "ትምህርቲ 3፦ HTML ርእስታት",
-      lesson4Title: "ትምህርቲ 4፦ ሕጡበ ጽሑፋት",
-
-      practiceTitle: "ናይ ልምምድ ስራሕ",
-      practiceInstruction: "ነዚ ሕቶ ክትምልስ ፈትን፦",
-      practiceQuestion: "ኣየናይ HTML tag እዩ ዝዓበየ ርእሲ ዝፈጥር?",
-
-      correctAnswer: "ቅኑዕ! h1 እቲ ዝዓበየ ርእሲ እዩ።",
-      wrongAnswer: "ጌና ኣይተሳኻዕካን። እንደገና ፈትን!",
-
-      congratulationsTitle: "እንቋዕ ሓጎሰካ!",
-      congratulationsText: "HTML ምምሃር ጀሚርካ ኣለኻ። ቀጻሊ ተለማመድን ክእለትካ ኣማዕብልን።",
-
-      backButton: "ናብ ኣካዳሚ ተመለስ",
-      footer: "© 2026 CodeNest Academy. ተማሃር። ስራሕ። ዕበ።"
-    }
-  };
-
+  // LANGUAGE SWITCHER
   const languageSwitcher =
     document.getElementById("languageSwitcher");
 
   let currentLanguage = "en";
 
   function changeLanguage(language) {
-    if (!translations[language]) return;
-
     currentLanguage = language;
     document.documentElement.lang = language;
 
-    document.querySelectorAll("[data-i18n]").forEach(element => {
-      const key = element.dataset.i18n;
-      const translatedText = translations[language][key];
-
-      if (translatedText !== undefined) {
-        element.textContent = translatedText;
-      }
-    });
-
     document.getElementById("result").textContent = "";
-
     localStorage.setItem("codenest-language", language);
   }
 
-  // Restore saved language
   const savedLanguage =
     localStorage.getItem("codenest-language") || "en";
 
-  languageSwitcher.value = translations[savedLanguage]
-    ? savedLanguage
-    : "en";
+  languageSwitcher.value =
+    savedLanguage === "ti" ? "ti" : "en";
 
   changeLanguage(languageSwitcher.value);
 
@@ -469,21 +522,103 @@
     changeLanguage(this.value);
   });
 
-  // Practice exercise answer
+  // ORIGINAL PRACTICE QUESTION
   function checkAnswer(answer) {
     const result = document.getElementById("result");
 
     if (answer === "h1") {
       result.textContent =
-        translations[currentLanguage].correctAnswer;
+        currentLanguage === "ti"
+          ? "ቅኑዕ! h1 እቲ ዝዓበየ ርእሲ እዩ።"
+          : "Correct! h1 is the largest heading.";
 
       result.style.color = "#4ade80";
     } else {
       result.textContent =
-        translations[currentLanguage].wrongAnswer;
+        currentLanguage === "ti"
+          ? "ጌና ኣይተሳኻዕካን። እንደገና ፈትን!"
+          : "Not quite. Try again!";
 
       result.style.color = "#fb923c";
     }
+  }
+
+  // EXTRA PRACTICE QUIZ
+  let score = 0;
+  let answeredQuestions = 0;
+
+  function checkPractice(button, selectedAnswer) {
+    const question = button.closest(".question");
+
+    if (question.dataset.answered === "true") {
+      return;
+    }
+
+    question.dataset.answered = "true";
+    answeredQuestions++;
+
+    const correctAnswer = question.dataset.answer;
+    const feedback = question.querySelector(".feedback");
+    const buttons = question.querySelectorAll("button");
+
+    buttons.forEach(btn => {
+      btn.disabled = true;
+    });
+
+    if (selectedAnswer === correctAnswer) {
+      score++;
+
+      feedback.textContent =
+        currentLanguage === "ti"
+          ? "ቅኑዕ! ጽቡቕ ስራሕ።"
+          : "Correct! Well done.";
+
+      feedback.style.color = "#4ade80";
+    } else {
+      feedback.textContent =
+        currentLanguage === "ti"
+          ? "ትኽክል ኣይኮነን። ቅኑዕ መልሲ፦ " + correctAnswer
+          : "Incorrect. Correct answer: " + correctAnswer;
+
+      feedback.style.color = "#fb923c";
+    }
+
+    document.getElementById("practiceScore").textContent =
+      "Score: " + score + " / 10";
+
+    if (answeredQuestions === 10) {
+      const percentage = score * 10;
+
+      document.getElementById("practiceScore").textContent +=
+        " — " + percentage + "%";
+
+      if (score >= 7) {
+        feedback.textContent +=
+          currentLanguage === "ti"
+            ? " እንቋዕ ሓጎሰካ!"
+            : " Excellent work!";
+      }
+    }
+  }
+
+  // RESET QUIZ
+  function resetPractice() {
+    score = 0;
+    answeredQuestions = 0;
+
+    document.querySelectorAll(".question").forEach(question => {
+      question.dataset.answered = "false";
+
+      question.querySelectorAll("button").forEach(button => {
+        button.disabled = false;
+      });
+
+      const feedback = question.querySelector(".feedback");
+      feedback.textContent = "";
+    });
+
+    document.getElementById("practiceScore").textContent =
+      "Score: 0 / 10";
   }
 </script>
 
