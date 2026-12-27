@@ -117,6 +117,8 @@ const translations = {
        brandName: "Redae",
        brandAcademy: "Web Academy",
        footerBrand: "Redae Web Academy",
+       footerBrand: "Redae Web Academy",
+       copyright: "All rights reserved.",
     },
 
     ti: {
@@ -232,6 +234,8 @@ const translations = {
         // Brand
         brandName: "ረዳኢ",
        brandAcademy: "ወብ ኣካዳሚ",
+       footerBrand: "ረዳኢ ወብ ኣካዳሚ",
+        copyright: "ኩሉ መሰላት ዝተሓለወ እዩ።",
         
     }
 };
