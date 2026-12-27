@@ -112,7 +112,11 @@ const translations = {
         contactDescription: "Online learning for everyone.",
         contactLink: "Get in touch",
         copyright: "All rights reserved.",
-        footerSlogan: "Learn. Build. Grow."
+        footerSlogan: "Learn. Build. Grow.",
+        // Brand
+brandName: "Redae",
+brandAcademy: "Web Academy",
+footerBrand: "Redae Web Academy",
     },
 
     ti: {
@@ -224,7 +228,11 @@ const translations = {
         contactDescription: "ንኹሉ ሰብ ዝኸውን ናይ ኢንተርነት ትምህርቲ።",
         contactLink: "ርኸቡና",
         copyright: "ኩሉ መሰላት ተሓልዩ እዩ።",
-        footerSlogan: "ተማሃር። ስራሕ። ዕበ።"
+        footerSlogan: "ተማሃር። ስራሕ። ዕበ።",
+        // Brand
+        brandName: "ረዳኢ",
+       brandAcademy: "ወብ ኣካዳሚ",
+        
     }
 };
 
