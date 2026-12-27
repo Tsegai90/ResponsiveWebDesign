@@ -67,6 +67,7 @@ button {
 }
 
 .logo {
+  color: var(--purple-light);
   font-size: 1.35rem;
   font-weight: 800;
   display: inline-flex;
