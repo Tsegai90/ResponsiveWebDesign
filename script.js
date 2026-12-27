@@ -27,7 +27,7 @@ const translations = {
         floatingText: "Learn. Practice. Build.",
 
         // About section
-        aboutEyebrow: "ABOUT CODENEST",
+        aboutEyebrow: "ABOUT RWA",
         aboutTitle: "Making Coding Accessible to Everyone",
         aboutDescription: "We believe everyone deserves the opportunity to learn programming and build a future with technology.",
         featureBeginnerTitle: "Beginner Friendly",
@@ -137,7 +137,7 @@ const translations = {
         floatingText: "ተማሃር። ተለማመድ። ስራሕ።",
 
         // About section
-        aboutEyebrow: "ብዛዕባ CODENEST",
+        aboutEyebrow: " ብዛዕባ RWA",
         aboutTitle: "ኮዲንግ ንኹሉ ሰብ ተበጻሒ ምግባር",
         aboutDescription: "ኩሉ ሰብ ፕሮግራሚንግ ክመሃርን ብቴክኖሎጂ መጻኢኡ ክሃንጽን ዕድል ክረክብ ኣለዎ ኢልና ንኣምን።",
         featureBeginnerTitle: "ንጀመርቲ ዝምችእ",
