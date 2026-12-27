@@ -4,6 +4,9 @@
 const translations = {
     en: {
         // Navigation
+        academyName: "Redae",
+        academySubtitle: "Web Academy",
+
         home: "Home",
         about: "About",
         courses: "Courses",
@@ -114,6 +117,8 @@ const translations = {
 
     ti: {
         // Navigation
+        academyName: "ረዳኢ",
+        academySubtitle: "ዌብ ኣካዳሚ",
         home: "ቤት",
         about: "ብዛዕባና",
         courses: "ኮርሳት",
