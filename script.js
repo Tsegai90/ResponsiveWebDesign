@@ -114,9 +114,9 @@ const translations = {
         copyright: "All rights reserved.",
         footerSlogan: "Learn. Build. Grow.",
         // Brand
-brandName: "Redae",
-brandAcademy: "Web Academy",
-footerBrand: "Redae Web Academy",
+       brandName: "Redae",
+       brandAcademy: "Web Academy",
+       footerBrand: "Redae Web Academy",
     },
 
     ti: {
@@ -227,7 +227,7 @@ footerBrand: "Redae Web Academy",
         contactHeading: "ርክብ",
         contactDescription: "ንኹሉ ሰብ ዝኸውን ናይ ኢንተርነት ትምህርቲ።",
         contactLink: "ርኸቡና",
-        copyright: "ኩሉ መሰላት ተሓልዩ እዩ።",
+        copyright: "ኩሉ መሰላት ዝተሓለወ እዩ።",
         footerSlogan: "ተማሃር። ስራሕ። ዕበ።",
         // Brand
         brandName: "ረዳኢ",
