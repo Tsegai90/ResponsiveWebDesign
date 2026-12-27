@@ -101,7 +101,7 @@ const translations = {
         // Call to action
         ctaEyebrow: "YOUR FUTURE STARTS HERE",
         ctaTitle: "Ready to Start Learning?",
-        ctaDescription: "Join CodeNest Academy and take your first step into web development.",
+        ctaDescription: "Join Redae web Academy and take your first step into web development.",
         ctaButton: "Start Your Free HTML Course →",
 
         // Footer
@@ -219,7 +219,7 @@ const translations = {
         // Call to action
         ctaEyebrow: "መጻኢኻ ኣብዚ ይጅምር",
         ctaTitle: "ምምሃር ክትጅምር ድሉው ዲኻ?",
-        ctaDescription: "ምስ CodeNest Academy ተጸንበር፣ ናብ ዌብ ደቨሎፕመንት ቀዳማይ ስጉምትኻ ውሰድ።",
+        ctaDescription: "ምስ ረዳኢ ወብ ኣካዳሚ ተጸንበር፣ ናብ ዌብ ደቨሎፕመንት ቀዳማይ ስጉምትኻ ውሰድ።",
         ctaButton: "ናጻ HTML ኮርስካ ጀምር →",
 
         // Footer
