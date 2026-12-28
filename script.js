@@ -13,6 +13,7 @@ const translations = {
         live: "Live Classes",
         projects: "Projects",
         getStarted: "Get Started",
+        pageTitle: "Redae Web Academy | Learn Web Development for Free",
 
         // Hero section
         heroEyebrow: "YOUR FREE ONLINE CODING ACADEMY",
@@ -131,6 +132,8 @@ const translations = {
         live: "ቀጥታ ትምህርቲ",
         projects: "ፕሮጀክታት",
         getStarted: "ጀምር",
+        pageTitle: "ረዳኢ ዌብ ኣካዳሚ | ምዕባለ መርበብ ሓበሬታ ብነጻ ተማሃር",
+
 
         // Hero section
         heroEyebrow: "ብነጻ ኮዲንግ ኣካዳሚኻ",
