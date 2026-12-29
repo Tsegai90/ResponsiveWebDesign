@@ -1,5 +1,5 @@
 
-// CodeNest Academy: English / Tigrinya language switcher
+// Redae Web Academy: English / Tigrinya language switcher
 
 const translations = {
     en: {
